@@ -1160,6 +1160,135 @@ False
 
 </details>
 
+### 9.17 split: 문자열을 나누어 리스트로 받기
+
+2026-11-23 추가 실습: [ex_str_06.py](../DAY04/ex_str_06.py). 앞에서 배운 검색·치환에 이어, 문자열을 나누고 다시 연결하는 방법을 배웠다.
+
+**소스코드**
+
+```python
+msg = "Good Luck"
+print(msg.split())
+print(msg.split(":"))
+print(msg.split("L"))
+print("  Good   Luck\tHappy\nDay  ".split())
+print("Good  Luck".split(" "))
+```
+
+**실행 결과**
+
+```text
+['Good', 'Luck']
+['Good Luck']
+['Good ', 'uck']
+['Good', 'Luck', 'Happy', 'Day']
+['Good', '', 'Luck']
+```
+
+반환값은 문자열 여러 개를 담은 list다. 구분자가 없으면 공백·탭·줄 바꿈 등 연속된 공백 문자를 기준으로 나누고 양 끝의 빈 항목을 제외한다. 구분자를 직접 주면 해당 문자열을 정확히 기준으로 나누므로 `split(" ")`은 기본 split과 다르다.
+
+구분자가 없으면 원문 전체가 원소 하나로 남고, 사용한 구분자 자체는 결과에 포함되지 않는다. `split("L")`에서 L 앞 공백은 제거되지 않는다. 빈 구분자 `split("")`는 ValueError다.
+
+### 9.18 join: 문자열 사이에 구분자를 넣어 연결
+
+**소스코드**
+
+```python
+msg = "Good Luck Happy Day"
+words = msg.split()
+print(words)
+print("*".join(words))
+print("".join(words))
+print("-".join(["2026", "11", "23"]))
+```
+
+**실행 결과**
+
+```text
+['Good', 'Luck', 'Happy', 'Day']
+Good*Luck*Happy*Day
+GoodLuckHappyDay
+2026-11-23
+```
+
+문법은 `구분자.join(문자열들을 담은 반복 가능한 객체)`다. 연결할 구분자 문자열의 메서드를 호출하며, 원소 사이에만 구분자가 들어간다. 결과는 str이다. 원소에 숫자가 섞여 있으면 먼저 str로 변환해야 한다. `"-".join([2026, 11, 23])`은 TypeError다.
+
+split → list → join → str 순서로 데이터 형태가 달라진다. 구분자나 여러 공백 정보가 사라질 수 있으므로 split과 join이 원문을 항상 그대로 복원하는 것은 아니다. 실습 주석의 joim은 join의 오타다.
+
+### 9.19 strip, lstrip, rstrip: 양 끝을 정리
+
+**소스코드**
+
+```python
+msg = "  Good Luck   "
+print(repr(msg), len(msg))
+print(repr(msg.strip()), len(msg.strip()))
+print(repr(msg.rstrip()), len(msg.rstrip()))
+print(repr(msg.lstrip()), len(msg.lstrip()))
+```
+
+**실행 결과**
+
+```text
+'  Good Luck   ' 14
+'Good Luck' 9
+'  Good Luck' 11
+'Good Luck   ' 12
+```
+
+| 메서드 | 제거하는 위치 |
+|---|---|
+| strip | 왼쪽과 오른쪽 양 끝 |
+| lstrip | left: 왼쪽, 앞부분 |
+| rstrip | right: 오른쪽, 끝부분 |
+
+기본값은 공백 문자 제거다. 문자열 내부의 Good과 Luck 사이 공백은 남으며, 원본 msg는 바뀌지 않는다. 반환값을 반영하려면 재할당한다. 실습 주석에는 lstrip과 rstrip의 방향이 반대로 적혀 있으므로 이 표를 기준으로 이해한다. strim이라는 표준 str 메서드는 없다.
+
+### 9.20 rstrip('.txt')는 정확한 확장자 제거가 아니다
+
+**소스코드**
+
+```python
+print("info.txt".rstrip(".txt"))
+print("text.txt".rstrip(".txt"))
+print("text.txt".removesuffix(".txt"))
+```
+
+**실행 결과**
+
+```text
+info
+te
+text
+```
+
+strip 계열의 인수는 정확한 부분 문자열이 아니라 **제거할 문자들의 집합**이다. `.rstrip(".txt")`는 오른쪽에서 '.', 't', 'x' 중 하나가 나오는 동안 계속 제거한다. 따라서 text.txt에서는 확장자뿐 아니라 파일명 끝의 x와 t까지 제거한다.
+
+정확한 접미사 `.txt`를 제거하려면 `removesuffix(".txt")`를 쓴다. Python 3.9 이상에 있어 PY311에서도 사용할 수 있다. 접미사가 없으면 원문이 반환된다.
+
+**복습 문제**
+
+```python
+raw = "  Good   Luck  "
+words = raw.split()
+print("-".join(words))
+print(raw.strip())
+print("report.txt".removesuffix(".txt"))
+```
+
+<details>
+<summary>정답 펼치기</summary>
+
+```text
+Good-Luck
+Good   Luck
+report
+```
+
+strip은 양 끝 공백만 없애고, split은 연속된 공백을 구분자로 묶어서 처리한다.
+
+</details>
+
 <!-- PRACTICE_SOURCE_START -->
 
 ## 10. 실습 코드 전체
@@ -1791,4 +1920,56 @@ print(f"{data} => {data.isnumeric()}")
 
 data = "오늘은좋은날"
 print(f"{data} => {data.isalpha()}")
+```
+
+### DAY04/ex_str_06.py
+
+[ex_str_06.py](../DAY04/ex_str_06.py)
+
+```python
+# -----------------------------------------------------------------------
+msg = "Good Luck"
+# -----------------------------------------------------------------------
+# (5) 문자열 분리하는 메서드 : split()
+# 분류 기준 [기] 공백
+# 1개의 문자열 => 여러 개의 문자열 반환 (리스트로 반환)
+# -----------------------------------------------------------------------
+# [기본값 - 공백]
+result = msg.split()
+print(f"{msg} 분리 => {result}")
+
+# [설정값 - ':']
+result = msg.split(':')
+print(f"{msg} 분리 => {result}")
+
+# [설정값 - 'L']
+result = msg.split('L')
+print(f"{msg} 분리 => {result}")
+
+# -----------------------------------------------------------------------
+# (6) 문자열 연결하는 메서드 : joim()
+# 연결 문자열을 문자열 사이에 추가해서 연결
+# 연결_문자열.join(문자열 여러개)
+# -----------------------------------------------------------------------
+msg = "Good Luck Happy Day"
+
+# 1개의 문자열 => 4개의 문자열
+result = msg.split()
+
+print('*'.join(result) , ''.join(result))
+
+# -----------------------------------------------------------------------
+# (7) 문자열 앞부분/끝부분 공백/특정문자 제거 메서드 : strim() 
+# - strip()  : 앞부분/끝부분의 공백/특정문자 제거
+# - rstrip() : 앞부분의 공백/특정문자 제거
+# - lstrip() : 끝부분의 공백/특정문자 제거
+# -----------------------------------------------------------------------
+msg = "  Good Luck   "
+
+print(f"{msg} 양쪽 공백 제거 => [전] {len(msg)} 개 - [후] {len(msg.strip())} 개")
+print(f"{msg} 오른쪽/끝부분 공백 제거 => [전] {len(msg)} 개 - [후] {len(msg.rstrip())} 개")
+print(f"{msg} 왼 쪽/앞부분 공백 제거 => [전] {len(msg)} 개 - [후] {len(msg.lstrip())} 개")
+
+datafile = "info.txt"
+print(f"오른쪽 끝부분 특정 문자열 제거 => [전] {datafile} - [후] {datafile.rstrip('.txt')}")
 ```
