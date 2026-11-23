@@ -223,9 +223,9 @@ nohtyP
 
 이후에는 아래 날짜별 상세 설명으로 개념을 복습하고, 마지막 파일별 코드 모음에서 실제 작성한 코드를 확인한다. 해설 예제는 학습을 위해 별도로 구성한 코드이며 실습 파일 자체를 바꾼 것은 아니다.
 
-## 화요일~금요일 학습 흐름
+## 날짜별 누적 학습 흐름
 
-최종 보완: 2026-11-20. 기존 학습 정리를 유지하고 DAY04의 문자열 슬라이싱과 길이 확인을 이어서 추가했다. 이 문서를 누적 갱신하며 실습 코드 전체는 마지막 코드 모음에서 함께 확인한다.
+최종 보완: 2026-11-23. 기존 학습 정리를 유지하고 DAY04의 문자열 내장함수·메서드를 이어서 추가했다. 이 문서를 누적 갱신하며 실습 코드 전체는 마지막 코드 모음에서 함께 확인한다.
 
 | 날짜 | 실습 | 배운 내용 | 이전 내용과 연결 |
 |---|---|---|---|
@@ -233,6 +233,7 @@ nohtyP
 | 11월 18일 수요일 | DAY02 | 객체 참조, print, 서식, input, 형 변환, 파일 저장 | 변수에 입력받아 문장을 만들고 저장 |
 | 11월 19일 목요일 | DAY03 | type, 형 변환·재할당, 객체·메모리, 문자열 인덱싱·슬라이싱 | 저장된 데이터의 종류와 일부 요소를 다루기 |
 | 11월 20일 금요일 | DAY04 | 양수·음수 인덱스, 슬라이싱 간격·역순, len, f-string 따옴표 | 문자열에서 규칙적인 위치의 문자를 선택하고 길이 확인 |
+| 11월 23일 월요일 | DAY04 추가 | min·max, ord·chr·bin, 대소문자 변환, find·index, replace, is 계열 | 문자열을 검색·변환하고 문자 종류 검사 |
 
 ### 핵심 개념 연결
 
@@ -960,6 +961,205 @@ False
 
 </details>
 
+### 9.11 문자열 내장함수: len, min, max
+
+2026-11-23 추가 학습. 실습: [ex_str_04.py](../DAY04/ex_str_04.py). len으로 개수를 구하고, min과 max로 문자열의 문자 중 코드 포인트가 가장 작거나 큰 문자를 선택한다.
+
+**소스코드**
+
+```python
+data = "오늘은 좋은날"
+print(len(data))
+data = "Good"
+print(min(data))
+print(max(data))
+```
+
+**실행 결과**
+
+```text
+7
+G
+o
+```
+
+공백도 길이에 포함된다. min과 max는 첫·마지막 위치나 대소문자 변환 결과를 반환하는 함수가 아니다. Good의 코드 포인트는 G=71, o=111, d=100이므로 최소 문자는 G, 최대 문자는 o다. `min("")`, `max("")`처럼 빈 문자열을 전달하면 ValueError가 발생한다.
+
+### 9.12 ord, chr, bin: 문자와 코드 포인트
+
+**소스코드**
+
+```python
+print(ord("G"))
+print(ord("o"))
+print(ord("d"))
+print(bin(ord("G")))
+print(chr(71))
+print(chr(100))
+print(chr(111))
+print(chr(ord("가")))
+```
+
+**실행 결과**
+
+```text
+71
+111
+100
+0b1000111
+G
+d
+o
+가
+```
+
+| 함수 | 입력 → 결과 |
+|---|---|
+| ord | 문자 하나 → 유니코드 코드 포인트 정수 |
+| chr | 유효한 코드 포인트 정수 → 문자 하나 |
+| bin | 정수 → 0b로 시작하는 2진수 표현 문자열 |
+
+ASCII 문자는 유니코드에서도 같은 코드값을 사용하지만, ord와 chr은 ASCII에만 한정되지 않는다. `ord("Good")`는 문자 하나가 아니므로 TypeError다. UTF-8과 CP949는 문자를 바이트로 인코딩하는 방식이며 ord의 결과와 구분한다. 예를 들어 `bin(ord("G"))`는 코드 포인트의 2진수 표기이지 UTF-8 파일 전체를 보여주는 것이 아니다.
+
+### 9.13 문자열 메서드와 불변성
+
+실습: [ex_str_05.py](../DAY04/ex_str_05.py). 내장함수는 `len(msg)`, 메서드는 `msg.upper()`처럼 객체를 통해 호출한다.
+
+**소스코드**
+
+```python
+msg = "Good Luck"
+print(msg.upper())
+print(msg.lower())
+print(msg.swapcase())
+print(msg)
+msg = msg.upper()
+print(msg)
+```
+
+**실행 결과**
+
+```text
+GOOD LUCK
+good luck
+gOOD lUCK
+Good Luck
+GOOD LUCK
+```
+
+upper는 대문자로, lower는 소문자로, swapcase는 각 문자의 대소문자를 반대로 바꾼 결과를 반환한다. 원래 문자열을 직접 수정하지 않는다. 마지막 줄처럼 결과를 반영하려면 재할당한다. 실습 파일에서는 재할당을 연속 실행하므로 upper → lower → swapcase 순서의 최종 msg는 GOOD LUCK이다.
+
+### 9.14 find와 index: 찾는 값이 없을 때 차이
+
+**소스코드**
+
+```python
+data = "HappyHappy"
+print(data.find("H"), data.index("H"))
+print(data.find("ap"), data.index("ap"))
+print(data.find("H", 1), data.index("H", 1))
+print(data.find("H", 1, 6), data.index("H", 1, 6))
+print(data.find("h"))
+# data.index("h")  # ValueError: 소문자 h는 없음
+```
+
+**실행 결과**
+
+```text
+0 0
+1 1
+5 5
+5 5
+-1
+```
+
+두 메서드 모두 검색 범위에서 처음 발견한 위치를 원본 문자열 기준 인덱스로 반환한다. 시작은 포함하고 끝은 제외하며 대소문자를 구분한다. `find("H", 1, 5)`는 인덱스 5를 제외하므로 -1이다.
+
+- find는 없을 때 -1을 반환한다. 실습 주석의 fine은 find의 오타다.
+- index는 없을 때 ValueError가 발생한다.
+- 인덱스 0도 검색 성공이다. `if data.find("H")`처럼 결과의 참·거짓만 검사하면 0과 -1을 잘못 판단할 수 있다. 포함 여부만 필요하면 `"H" in data`가 명확하다.
+
+### 9.15 replace: 치환 횟수 지정
+
+**소스코드**
+
+```python
+data = "Good Good"
+print(data.replace("G", "g"))
+print(data.replace("G", "g", 1))
+print(data)
+```
+
+**실행 결과**
+
+```text
+good good
+good Good
+Good Good
+```
+
+문법은 `문자열.replace(기존문자열, 새문자열, 횟수)`다. 횟수를 생략하면 모두, 1을 주면 앞에서 한 번만 치환한다. 세 번째 인수는 인덱스 범위가 아니다. 반환값을 저장하지 않으면 원본 변수는 그대로다. 문자열은 불변이므로 `data[0] = "g"`는 TypeError다.
+
+### 9.16 is 계열: 자료형이 아니라 문자열 내용 검사
+
+**소스코드**
+
+```python
+print("261123".isdecimal(), "261123".isdigit(), "261123".isnumeric())
+print("261123".isalnum())
+print("오늘은좋은날".isalpha())
+print("오늘은 좋은날".isalpha())
+print("²".isdecimal(), "²".isdigit(), "²".isnumeric())
+print("½".isdecimal(), "½".isdigit(), "½".isnumeric())
+print("-12".isdigit(), "3.14".isdigit())
+```
+
+**실행 결과**
+
+```text
+True True True
+True
+True
+False
+False True True
+False False True
+False False
+```
+
+| 메서드 | 비어 있지 않은 문자열의 모든 문자가 충족해야 할 조건 |
+|---|---|
+| isdecimal | 십진 숫자 문자 |
+| isdigit | 십진 숫자 및 일부 추가 숫자 문자(예: 위 첨자 ²) |
+| isnumeric | 숫자 의미를 갖는 더 넓은 문자(예: 분수 ½) |
+| isalpha | 한글을 포함한 유니코드 문자 범주 중 알파벳 문자 |
+| isalnum | 알파벳 문자 또는 숫자 문자 |
+
+숫자 문자 인정 범위는 isdecimal ⊂ isdigit ⊂ isnumeric이다. 이것은 문자열이 int나 float 자료형인지 확인하는 검사가 아니다. 공백·부호·소수점은 위 숫자 검사에서 허용되지 않는다. 빈 문자열은 위 모든 검사에서 False다. isnumeric이 True여도 `int("½")`처럼 숫자 변환이 가능한 것은 아니다.
+
+**복습 문제**
+
+```python
+word = "Good Good"
+print(word.find("Good", 1))
+print(word.replace("Good", "Luck", 1))
+print(word)
+print("Python3".isalnum())
+print("Python3".isalpha())
+```
+
+<details>
+<summary>정답 펼치기</summary>
+
+```text
+5
+Luck Good
+Good Good
+True
+False
+```
+
+</details>
+
 <!-- PRACTICE_SOURCE_START -->
 
 ## 10. 실습 코드 전체
@@ -1490,4 +1690,105 @@ print(f' L not in {msg} => {"L" not in msg}')
 print(f' uc not in {msg} => {"uc" not in msg}')
 
 print(f' 1 in {"123"} => {"1" in "123"}')
+```
+
+### DAY04/ex_str_04.py
+
+[ex_str_04.py](../DAY04/ex_str_04.py)
+
+```python
+# -----------------------------------------------------------------------
+# 파이썬 제공 내장함수
+# -----------------------------------------------------------------------
+# 1) 원소 개수 반환 함수 : len() => 
+data = "오늘은 좋은날"
+
+print(f"{data} 원소 개수: {len(data)}개")
+
+# ----------------------------------------------------------------------
+# 2) 최소 최대 반환  함수 : min() max()
+# => index 문자 단위 코드 비교 - 아스키 코드 값
+data = "Good"
+
+print(f"{data} 최소값: {min(data)}")
+print(f"{data} 최대값: {max(data)}")
+
+# ----------------------------------------------------------------------
+# 3) 코드값 변환 / 문자로 변환 함수 : ord(문자1개) / chr(코드정수)
+# cp949 , Utf-8
+# bin(정수) => 2진수 문자열 
+print(f'{data[0]}의 코드값 : {ord( data[0] )} - { bin( ord(data[0]) ) }')
+print(f'{data[1]}의 코드값 : {ord( data[1] )} - { bin( ord(data[1]) ) }')
+print(f'{data[-1]}의 코드값 : {ord( data[-1] )} - { bin( ord(data[-1]) ) }')
+
+print(f'코드값 {71}의 문자 : {chr( 71 )}')
+print(f'코드값 {100}의 문자 : {chr( 100 )}')
+print(f'코드값 {111}의 문자 : {chr( 111 )}')
+```
+
+### DAY04/ex_str_05.py
+
+[ex_str_05.py](../DAY04/ex_str_05.py)
+
+```python
+# -----------------------------------------------------------------------
+# 파이썬 문자열 전용 메서드 사용법 : 변수명.메서드명()
+# class str : str을 나타내는 변수들 => 속성, 필드, 어트리뷰트 
+# 사용하는 함수들 => 메서드
+# 파이썬 : 힙 영역에 저장 후 주소를 변수에 저장 
+# age = 10 => age.번수명() age.메서드명 ()
+# C, java : 기본 타입을 스택 영역에 저장하고 변수를 지정
+# 문자열 저장 문법 : 변수명 = '데이터' = str('데이터)
+# -----------------------------------------------------------------------
+# => str 타입 인스턴스 생명
+msg = "Good Luck" # Good luck 저장 주소
+# => str 전용 메서드 사용
+# => (1) 대소문자 변환 메서드
+msg = msg.upper() # GOOD LUCK 저장 주소
+msg = msg.lower() # good luck 저장 주소
+msg = msg.swapcase() # 대문자 소문자 변환 
+
+# => (2) 원소의 인덱스 반환 메서드
+# fine() 메서드 : 0을 포함한 양수 인덱스, 없으면 -1 반환
+# index() 메서드 : 0을 포함한 양수 인덱스, 없으면 Error 반환
+# 가장 먼저 발견된 문자/문자열 인덱스 반환
+data = "HappyHappy"
+print(f'H index => {data.find("H")} , {data.index("H")}')
+# print(f'h index => {data.find("h")} , {data.index("h")}')
+print(f'ap index => {data.find("ap")} , {data.index("ap")}')
+
+# find(문자열, 시작인덱스, 끝인덱스)  : 지정된 범위안에서 원소 인덱스 찾기
+# index(문자열, 시작인덱스, 끝인덱스) : 지정된 범위안에서 원소 인덱스 찾기
+print(f'H index => {data.find("H", 1)} , {data.index("H", 1)}')
+print(f'H index => {data.find("H", 1, 6)} , {data.index("H", 1, 6)}')
+
+# -----------------------------------------------------------------------
+# => (3) 원소 값 변경 메서드 => replace()
+# - 동일한 문자열 전체 또는 일부 변경
+# - 지정 범위 내 문자열 전체 또는 일부 변경
+# -----------------------------------------------------------------------
+data = "Good Good"
+
+# 'G' => 'g'
+# data[0] = 'g' 미지원 기능, Error 발생
+
+data1 = data.replace('G', 'g')
+print(f'{data} => {data1}')
+
+data1 = data.replace('G', 'g', 1)
+print(f'{data} => {data1}')
+
+# -----------------------------------------------------------------------
+# => (4) 문자열 데이터의 타입을 검사하는 메서드 => isXXXX() : True/False
+# -----------------------------------------------------------------------
+data = "261123"
+
+# isdecimal() < isdigit() < isnumeric()
+print(f"{data} => {data.isdigit()}")
+print(f"{data} => {data.isalnum()}")
+print(f"{data} => {data.isdecimal()}")
+print(f"{data} => {data.isnumeric()}")
+
+data = "오늘은좋은날"
+print(f"{data} => {data.isalpha()}")
 ```
