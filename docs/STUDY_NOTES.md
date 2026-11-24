@@ -1973,3 +1973,8 @@ print(f"{msg} 왼 쪽/앞부분 공백 제거 => [전] {len(msg)} 개 - [후] {l
 datafile = "info.txt"
 print(f"오른쪽 끝부분 특정 문자열 제거 => [전] {datafile} - [후] {datafile.rstrip('.txt')}")
 ```
+
+
+## DAY02 ? 2026-11-25
+
+[DAY02: objects, lists, tuples, copying and unpacking](../DAY02/STUDY_NOTES.md)
