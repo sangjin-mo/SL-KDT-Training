@@ -1978,3 +1978,9 @@ print(f"오른쪽 끝부분 특정 문자열 제거 => [전] {datafile} - [후] 
 ## DAY02 ? 2026-11-25
 
 [DAY02: objects, lists, tuples, copying and unpacking](../DAY02/STUDY_NOTES.md)
+
+<!-- DAY_NOTES_NAV -->
+
+## DAY별 자료 찾아보기 (2026-11-30 보완)
+
+이전 누적 학습 내용은 유지합니다. 이후 상세 개념·소스코드·실행 결과·복습은 [DAY별 자료 목록](../README.md#day별-학습코드복습-자료)에서 열 수 있습니다. 준비교육 DAY01~04와 본 수업 DAY02~05를 구분해 정리했습니다.
