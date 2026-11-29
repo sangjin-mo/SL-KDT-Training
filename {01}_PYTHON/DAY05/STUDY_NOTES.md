@@ -293,7 +293,7 @@ Go => 1000111 1101111
 
 ## 수업 코드 원문
 
-원문에는 학습 중 작성한 오류나 미완성 부분이 있을 수 있습니다. 위 해설의 수정 사항과 비교하며 읽습니다. HW 파일은 포함하지 않습니다.
+원문에는 학습 중 작성한 오류나 미완성 부분이 있을 수 있습니다. 위 해설의 수정 사항과 비교하며 읽습니다. 일반 수업 코드 원문입니다. 과제와 학생용 문제는 아래의 「과제·연습문제로 복습하기」에 별도로 정리했습니다.
 
 <details>
 <summary>ex_comprehesion_1.py 원문 펼치기</summary>
@@ -766,3 +766,440 @@ else:
 </details>
 
 <!-- DAY_REVIEW_END -->
+
+---
+
+<!-- EXERCISE_REVIEW_START -->
+
+## 과제·연습문제로 복습하기
+
+2026-11-30 보완: 다시 올린 과제와 학생용 연습 파일을 이번 정리에 포함했습니다. 문제 원본과 작성 코드는 유지하고, 이 절에 해설과 예시를 덧붙입니다.
+
+### PYTHON_함수만들기연습_11문제_학생용.py
+
+[실제 작성한 Python 파일 열기](PYTHON_함수만들기연습_11문제_학생용.py) · 11문제
+
+| 구분 | 번호 | 문제 |
+|---|---|---|
+| 함수 | 1 | 인사하는 함수 |
+| 함수 | 2 | 값을 돌려주는 함수 |
+| 함수 | 3 | 이름을 받아 인사하기 |
+| 함수 | 4 | 두 수를 더하는 함수 |
+| 함수 | 5 | 두 배로 만드는 함수 |
+| 함수 | 6 | 짝수인지 알려 주는 함수 |
+| 함수 | 7 | 더 큰 수를 돌려주는 함수 |
+| 함수 | 8 | 기본값이 있는 인사 |
+| 함수 | 9 | 기본값이 있는 가격 계산 |
+| 함수 | 10 | 몇 개든 더하는 함수 |
+| 함수 | 11 | 메뉴가 있는 사칙 연산 계산기 |
+
+문제별 제목을 눌러 풀이 흐름과 소스코드, 실행 예시를 펼쳐 보세요. 입력 안내 문구는 생략하고 출력값만 표시했습니다.
+
+<details>
+<summary>(1) 인사하는 함수</summary>
+
+**풀이 흐름**
+
+hello 안에서는 인사 한 번만 출력하고, 함수 밖에서 두 번 호출합니다.
+
+**현재 작성 코드**
+
+```python
+def hello():
+    print("안녕하세요")
+    
+hello()
+hello()
+```
+
+**실행 결과**
+
+```text
+안녕하세요
+안녕하세요
+```
+
+</details>
+
+<details>
+<summary>(2) 값을 돌려주는 함수</summary>
+
+**풀이 흐름**
+
+get_menu는 문자열을 return하고, 호출 결과를 menu에 저장한 뒤 출력합니다.
+
+**현재 작성 코드**
+
+```python
+def get_menu():
+    return '김밥'
+menu = get_menu()
+print(f'오늘의 메뉴: {menu}')
+```
+
+**실행 결과**
+
+```text
+오늘의 메뉴: 김밥
+```
+
+</details>
+
+<details>
+<summary>(3) 이름을 받아 인사하기</summary>
+
+**풀이 흐름**
+
+이름 입력은 함수 밖에서 하고, 입력값을 인자로 전달합니다.
+
+**입력 예시**
+
+```text
+홍길동
+```
+
+**현재 작성 코드**
+
+```python
+def greet(name):
+    print(f'{name}님, 안녕하세요')
+name = input('name: ')
+greet(name)
+```
+
+**실행 결과**
+
+```text
+홍길동님, 안녕하세요
+```
+
+</details>
+
+<details>
+<summary>(4) 두 수를 더하는 함수</summary>
+
+**풀이 흐름**
+
+두 번 입력받아 각각 int로 변환하고, add의 반환값을 출력합니다.
+
+**입력 예시**
+
+```text
+3
+5
+```
+
+**현재 작성 코드**
+
+```python
+def add(num1 = 0, num2 = 0):
+    return num1 + num2
+num1 = int(input('첫 번째 수: '))
+num2 = int(input('두 번째 수: '))
+print(f'{add(num1, num2)}')
+```
+
+**실행 결과**
+
+```text
+8
+```
+
+</details>
+
+<details>
+<summary>(5) 두 배로 만드는 함수</summary>
+
+**풀이 흐름**
+
+double(num)의 반환값을 다시 double의 인자로 전달하면 네 배가 됩니다.
+
+**입력 예시**
+
+```text
+7
+```
+
+**현재 작성 코드**
+
+```python
+def double(num):
+    return num * 2
+num = int(input('정수: '))
+print(double(num))
+print(double(double(num)))
+```
+
+**실행 결과**
+
+```text
+14
+28
+```
+
+</details>
+
+<details>
+<summary>(6) 짝수인지 알려 주는 함수</summary>
+
+**풀이 흐름**
+
+나머지가 0인지 비교한 bool을 그대로 반환합니다.
+
+**입력 예시**
+
+```text
+8
+```
+
+**현재 작성 코드**
+
+```python
+def is_even(num):
+    return num%2==0
+num = int(input('정수: '))
+print(is_even(num))
+```
+
+**실행 결과**
+
+```text
+True
+```
+
+</details>
+
+<details>
+<summary>(7) 더 큰 수를 돌려주는 함수</summary>
+
+**풀이 흐름**
+
+두 값을 비교해 큰 값을 반환합니다. 수업에서 허용한 조건부 표현식으로 작성했습니다.
+
+**입력 예시**
+
+```text
+12
+30
+```
+
+**현재 작성 코드**
+
+```python
+def bigger(num1, num2):
+    return num1 if num1>num2 else num2
+num1 = int(input('첫 번째 수: '))
+num2 = int(input('두 번째 수: '))
+print(f'큰 수: {bigger(num1, num2)}')
+```
+
+**실행 결과**
+
+```text
+큰 수: 30
+```
+
+</details>
+
+<details>
+<summary>(8) 기본값이 있는 인사</summary>
+
+**풀이 흐름**
+
+인사말 인자를 생략하면 기본값, 전달하면 그 인사말을 사용합니다.
+
+**입력 예시**
+
+```text
+홍길동
+```
+
+**현재 작성 코드**
+
+```python
+def greet(name,message = '안녕하세요'):
+    print(f'{name}님, {message}')
+name = input('name: ')
+greet(name)
+greet(name, '반갑습니다')
+```
+
+**실행 결과**
+
+```text
+홍길동님, 안녕하세요
+홍길동님, 반갑습니다
+```
+
+</details>
+
+<details>
+<summary>(9) 기본값이 있는 가격 계산</summary>
+
+**풀이 흐름**
+
+가격만 입력받습니다. 개수는 생략하거나 3을 전달해 기본값 동작을 비교합니다.
+
+**입력 예시**
+
+```text
+3000
+```
+
+**현재 작성 코드**
+
+```python
+def total(cost, num = 1):
+    return cost*num
+cost = int(input('cost: '))
+print(total(cost))
+print(total(cost, 3))
+```
+
+**실행 결과**
+
+```text
+3000
+9000
+```
+
+</details>
+
+<details>
+<summary>(10) 몇 개든 더하는 함수</summary>
+
+**풀이 흐름**
+
+*num에 위치 인자가 튜플로 모입니다. sum(())은 0입니다.
+
+**현재 작성 코드**
+
+```python
+def add_all(*num):
+    return sum(num)
+
+print(add_all(1, 2))
+print(add_all(1, 2, 3, 4, 5))
+print(add_all())
+```
+
+**실행 결과**
+
+```text
+3
+15
+0
+```
+
+</details>
+
+<details>
+<summary>(11) 메뉴가 있는 사칙 연산 계산기</summary>
+
+**풀이 흐름**
+
+수 초기화 → 메뉴 반복 → 입력/계산 분기 → 0 나눗셈 검사 → 6에서 break 순서입니다.
+
+**입력 예시**
+
+```text
+1
+12
+4
+2
+5
+6
+```
+
+**현재 작성 코드**
+
+```python
+def add(num1 = 0, num2 = 0):
+    return num1 + num2
+def sub(num1 = 0, num2 = 0):
+    return num1 - num2
+def mul(num1 = 0, num2 = 0):
+    return num1 * num2
+def div(num1 = 0, num2 = 0):
+    return num1 / num2 
+
+num1 = 0
+num2 = 0
+
+while 1:
+    print('1. 입력\n2. 덧셈\n3. 뺄셈\n4. 곱셈\n5. 나눗셈\n6. 종료')
+    menu = int(input('menu: '))
+
+    if menu == 6:
+        print('종료합니다')
+        break
+
+    elif menu == 1:    
+        num1 = int(input('첫 번째 수: '))
+        num2 = int(input('두 번째 수: '))
+
+    elif menu == 2:    
+        print(f'{num1} + {num2} = {add(num1, num2)}')
+    
+    elif menu == 3:    
+        print(f'{num1} - {num2} = {sub(num1, num2)}')
+    
+    elif menu == 4:    
+        print(f'{num1} x {num2} = {mul(num1, num2)}')
+    
+    elif menu == 5:    
+        print(f'{num1} / {num2} = {div(num1, num2)}') if num2 else print('0 으로 나눌 수 없습니다')
+
+    else:
+        print('1 ~ 6 중에서 고르세요')
+```
+
+**실행 결과**
+
+```text
+1. 입력
+2. 덧셈
+3. 뺄셈
+4. 곱셈
+5. 나눗셈
+6. 종료
+1. 입력
+2. 덧셈
+3. 뺄셈
+4. 곱셈
+5. 나눗셈
+6. 종료
+12 + 4 = 16
+1. 입력
+2. 덧셈
+3. 뺄셈
+4. 곱셈
+5. 나눗셈
+6. 종료
+12 / 4 = 3.0
+1. 입력
+2. 덧셈
+3. 뺄셈
+4. 곱셈
+5. 나눗셈
+6. 종료
+종료합니다
+```
+
+</details>
+
+#### 계산기 추가 복습
+
+입력 전 계산, 네 가지 연산, 0으로 나누기, 범위 밖 메뉴, 종료를 확인했습니다. `div(7, 0)` 자체는 ZeroDivisionError이지만 현재 메뉴 코드가 호출 전에 0을 검사하므로 사용자 흐름에서는 오류를 막습니다. 숫자가 아닌 메뉴 입력은 현재 범위 밖이므로 int 변환 오류가 날 수 있습니다.
+
+```text
+초기값 num1=0, num2=0
+  → 메뉴 표시 및 선택
+  → 1: 두 수 입력 후 메뉴로
+  → 2~4: 함수 계산 및 결과 출력 후 메뉴로
+  → 5: 0 검사 → 계산 또는 안내 → 메뉴로
+  → 6: 종료
+  → 그 외: 안내 후 메뉴로
+```
+
+<!-- EXERCISE_REVIEW_END -->
