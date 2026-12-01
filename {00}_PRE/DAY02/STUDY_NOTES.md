@@ -1,6 +1,126 @@
-> 이 폴더는 준비교육 DAY02입니다. 입력·출력·파일 저장은 후반의 「준비교육 DAY02」에서 복습합니다. 기존 객체·리스트·튜플 자료도 유지했습니다. [본 수업 DAY02 자료](../%7B01%7D_PYTHON/DAY02/STUDY_NOTES.md)와 구분해서 읽으세요.
+# 준비교육 DAY02 — 입력·출력·파일 저장
 
-# DAY02 — 객체·리스트·튜플 공부자료
+> 컨테이너 문제 풀이와 과제 코드는 [파이썬교육 DAY02](../../%7B01%7D_PYTHON/DAY02/STUDY_NOTES.md)에서도 확인할 수 있습니다.
+
+최종 보완: 2026-11-30. 현재 폴더의 수업 코드와 대화에서 복습한 내용을 기준으로 정리했습니다.
+
+## 학습 목표
+
+문자열로 입력받은 데이터를 변환하고, 출력 형식을 지정해 화면이나 파일에 기록합니다.
+
+## 개념과 코드 따라 하기
+
+### 입력 후 정수 변환
+
+실습에서는 input()으로 받습니다. 아래는 같은 입력값을 고정해 계산 흐름을 확인하는 예제입니다.
+
+```python
+first, second = '7', '3'
+print(f'문자열 연결: {first + second}')
+print(f'숫자 덧셈: {int(first) + int(second)}')
+```
+
+**실행 결과**
+
+```text
+문자열 연결: 73
+숫자 덧셈: 10
+```
+
+### sep와 end
+
+sep는 여러 출력값 사이에, end는 출력 마지막에 들어갑니다.
+
+```python
+print('A', 'B', sep='*')
+print('A', 'B', sep='', end='★')
+print('다음 출력')
+```
+
+**실행 결과**
+
+```text
+A*B
+AB★다음 출력
+```
+
+### 세 가지 문자열 서식
+
+f-string은 중괄호 안의 식을 계산합니다. 일반 문자열의 중괄호는 글자 그대로입니다.
+
+```python
+year, month, day = 2026, 11, 18
+print('오늘은 %s년 %s월 %s일입니다.' % (year, month, day))
+print('오늘은 {}년 {}월 {}일입니다.'.format(year, month, day))
+print(f'오늘은 {year}년 {month}월 {day}일입니다.')
+print('year = {year}')
+```
+
+**실행 결과**
+
+```text
+오늘은 2026년 11월 18일입니다.
+오늘은 2026년 11월 18일입니다.
+오늘은 2026년 11월 18일입니다.
+year = {year}
+```
+
+## 자주 쓰는 문법 정리
+
+| 기능 | 문법 | 주의점 |
+|---|---|---|
+| 입력 | `input("이름: ")` | 반환값은 str |
+| 정수 변환 | `int("20")` | 숫자가 아니면 ValueError |
+| 화면 출력 | `print(f"{name}")` | 기본적으로 줄 바꿈 |
+| 파일 쓰기 | `file.write(text)` | 줄 바꿈을 직접 넣음 |
+| 파일 열기 | `open(path, "w", encoding="utf-8")` | w는 기존 내용 덮어쓰기 |
+
+## 실습할 때 주의할 점
+
+아래는 자기소개 저장 실습을 정리한 코드입니다. 실행하면 현재 작업 폴더에 파일을 만듭니다. `with`는 파일 닫기를 자동으로 처리하는 보완 문법입니다.
+
+```python
+name = input("이름: ")
+major = input("전공: ")
+with open("intro.txt", "w", encoding="utf-8") as myfile:
+    myfile.write(f"저의 이름은 {name}입니다.\n")
+    myfile.write(f"저는 {major}을 전공했습니다.\n")
+```
+
+동일한 값이 언제나 같은 객체로 저장되는 것은 아닙니다. 값은 `==`, 객체 동일성은 `is`로 비교합니다. `id()`는 객체 식별값이며 메모리 주소처럼 해석하는 것은 CPython 구현에 관한 설명입니다.
+
+## 스스로 복습하기
+
+- **질문:** input으로 20을 입력하면 int인가?
+  **확인:** str입니다. 계산하려면 int()로 변환합니다.
+- **질문:** write가 자동으로 줄을 바꾸는가?
+  **확인:** 아닙니다. 문자열 끝에 \n을 넣습니다.
+
+## 작성한 코드 찾아보기
+
+- [ex_casting.py](ex_casting.py)
+- [ex_input01.py](ex_input01.py)
+- [ex_list_01.py](ex_list_01.py)
+- [ex_list_02.py](ex_list_02.py)
+- [ex_list_03.py](ex_list_03.py)
+- [ex_list_04.py](ex_list_04.py)
+- [ex_list_05.py](ex_list_05.py)
+- [ex_list_06.py](ex_list_06.py)
+- [ex_list_07.py](ex_list_07.py)
+- [ex_object.py](ex_object.py)
+- [ex_pack_unpack.py](ex_pack_unpack.py)
+- [ex_print01.py](ex_print01.py)
+- [ex_print02.py](ex_print02.py)
+- [ex_print03.py](ex_print03.py)
+- [ex_print_input.py](ex_print_input.py)
+- [ex_sequence.py](ex_sequence.py)
+- [ex_tuple_01.py](ex_tuple_01.py)
+- [ex_var01.py](ex_var01.py)
+- [ex_var02.py](ex_var02.py)
+
+<!-- DAY_REVIEW_END -->
+
+## 참고 자료 — 객체·리스트·튜플
 
 [자료형별 메서드·내장함수 사용법과 결과 정리표](DATATYPE_REFERENCE.md)
 
@@ -614,123 +734,3 @@ print(local)
 ---
 
 <!-- DAY_REVIEW_START -->
-
-# 준비교육 DAY02 — 입력·출력·파일 저장
-
-최종 보완: 2026-11-30. 현재 폴더의 수업 코드와 대화에서 복습한 내용을 기준으로 정리했습니다.
-
-## 학습 목표
-
-문자열로 입력받은 데이터를 변환하고, 출력 형식을 지정해 화면이나 파일에 기록합니다.
-
-## 개념과 코드 따라 하기
-
-### 입력 후 정수 변환
-
-실습에서는 input()으로 받습니다. 아래는 같은 입력값을 고정해 계산 흐름을 확인하는 예제입니다.
-
-```python
-first, second = '7', '3'
-print(f'문자열 연결: {first + second}')
-print(f'숫자 덧셈: {int(first) + int(second)}')
-```
-
-**실행 결과**
-
-```text
-문자열 연결: 73
-숫자 덧셈: 10
-```
-
-### sep와 end
-
-sep는 여러 출력값 사이에, end는 출력 마지막에 들어갑니다.
-
-```python
-print('A', 'B', sep='*')
-print('A', 'B', sep='', end='★')
-print('다음 출력')
-```
-
-**실행 결과**
-
-```text
-A*B
-AB★다음 출력
-```
-
-### 세 가지 문자열 서식
-
-f-string은 중괄호 안의 식을 계산합니다. 일반 문자열의 중괄호는 글자 그대로입니다.
-
-```python
-year, month, day = 2026, 11, 18
-print('오늘은 %s년 %s월 %s일입니다.' % (year, month, day))
-print('오늘은 {}년 {}월 {}일입니다.'.format(year, month, day))
-print(f'오늘은 {year}년 {month}월 {day}일입니다.')
-print('year = {year}')
-```
-
-**실행 결과**
-
-```text
-오늘은 2026년 11월 18일입니다.
-오늘은 2026년 11월 18일입니다.
-오늘은 2026년 11월 18일입니다.
-year = {year}
-```
-
-## 자주 쓰는 문법 정리
-
-| 기능 | 문법 | 주의점 |
-|---|---|---|
-| 입력 | `input("이름: ")` | 반환값은 str |
-| 정수 변환 | `int("20")` | 숫자가 아니면 ValueError |
-| 화면 출력 | `print(f"{name}")` | 기본적으로 줄 바꿈 |
-| 파일 쓰기 | `file.write(text)` | 줄 바꿈을 직접 넣음 |
-| 파일 열기 | `open(path, "w", encoding="utf-8")` | w는 기존 내용 덮어쓰기 |
-
-## 실습할 때 주의할 점
-
-아래는 자기소개 저장 실습을 정리한 코드입니다. 실행하면 현재 작업 폴더에 파일을 만듭니다. `with`는 파일 닫기를 자동으로 처리하는 보완 문법입니다.
-
-```python
-name = input("이름: ")
-major = input("전공: ")
-with open("intro.txt", "w", encoding="utf-8") as myfile:
-    myfile.write(f"저의 이름은 {name}입니다.\n")
-    myfile.write(f"저는 {major}을 전공했습니다.\n")
-```
-
-동일한 값이 언제나 같은 객체로 저장되는 것은 아닙니다. 값은 `==`, 객체 동일성은 `is`로 비교합니다. `id()`는 객체 식별값이며 메모리 주소처럼 해석하는 것은 CPython 구현에 관한 설명입니다.
-
-## 스스로 복습하기
-
-- **질문:** input으로 20을 입력하면 int인가?
-  **확인:** str입니다. 계산하려면 int()로 변환합니다.
-- **질문:** write가 자동으로 줄을 바꾸는가?
-  **확인:** 아닙니다. 문자열 끝에 \n을 넣습니다.
-
-## 작성한 코드 찾아보기
-
-- [ex_casting.py](ex_casting.py)
-- [ex_input01.py](ex_input01.py)
-- [ex_list_01.py](ex_list_01.py)
-- [ex_list_02.py](ex_list_02.py)
-- [ex_list_03.py](ex_list_03.py)
-- [ex_list_04.py](ex_list_04.py)
-- [ex_list_05.py](ex_list_05.py)
-- [ex_list_06.py](ex_list_06.py)
-- [ex_list_07.py](ex_list_07.py)
-- [ex_object.py](ex_object.py)
-- [ex_pack_unpack.py](ex_pack_unpack.py)
-- [ex_print01.py](ex_print01.py)
-- [ex_print02.py](ex_print02.py)
-- [ex_print03.py](ex_print03.py)
-- [ex_print_input.py](ex_print_input.py)
-- [ex_sequence.py](ex_sequence.py)
-- [ex_tuple_01.py](ex_tuple_01.py)
-- [ex_var01.py](ex_var01.py)
-- [ex_var02.py](ex_var02.py)
-
-<!-- DAY_REVIEW_END -->

@@ -8,8 +8,8 @@ Python 기초 강의노트 · DAY01~DAY04 · 환경 준비부터 문자열 처�
 
 | 단계 | 강의자료 PDF | 먼저 해 볼 문제 |
 | --- | --- | --- |
-| 개발환경 | 《VSCODE_PYTHON_환경구축 (1)》, 《가상환경_아나콘다_개발환경》 | [준비교육 DAY01](../DAY01/STUDY_NOTES.md)에서 선택한 인터프리터와 실제 실행 경로를 확인합니다. |
-| 문법과 값 | 《PYTHON_Programming》 CH04·CH05, 《PYTHON_메모리구조_실행흐름》 | [준비교육 DAY02](../DAY02/STUDY_NOTES.md)에서 입력을 정수로 바꿔 계산하고, [DAY03](../DAY03/STUDY_NOTES.md)에서 문자열을 인덱싱합니다. 이름의 지역·전역 범위는 본 수업 DAY06과 이어집니다. |
+| 개발환경 | 《VSCODE_PYTHON_환경구축 (1)》, 《가상환경_아나콘다_개발환경》 | [준비교육 DAY01](../%7B00%7D_PRE/DAY01/STUDY_NOTES.md)에서 선택한 인터프리터와 실제 실행 경로를 확인합니다. |
+| 문법과 값 | 《PYTHON_Programming》 CH04·CH05, 《PYTHON_메모리구조_실행흐름》 | [준비교육 DAY02](../%7B00%7D_PRE/DAY02/STUDY_NOTES.md)에서 입력을 정수로 바꿔 계산하고, [DAY03](../%7B00%7D_PRE/DAY03/STUDY_NOTES.md)에서 문자열을 인덱싱합니다. 이름의 지역·전역 범위는 본 수업 DAY06과 이어집니다. |
 | 컨테이너 | 《DAY02_PYTHON_컨테이너자료형》, 《PYTHON_DATATYPE_실습문제_Ⅰ》 | [본 수업 DAY02](../%7B01%7D_PYTHON/DAY02/STUDY_NOTES.md)에서 숫자 통계, 좌표 튜플, 전화번호 가리기를 풉니다. |
 | 조회와 조건 | 《PYTHON_DATATYPE_실습문제_Ⅱ》, 《PYTHON_연습1단계_컨테이너_조건문》, 《PYTHON_연습2단계_컨테이너_조건문》, 《PYTHON_연습3단계_컨테이너_조건문》 | [본 수업 DAY03](../%7B01%7D_PYTHON/DAY03/STUDY_NOTES.md)에서 재고 확인, 자판기 거스름돈, 도서 대출 조건을 따라갑니다. |
 | 반복과 함수 기초 | 《PYTHON_제어문》, 《PYTHON_함수》 | [DAY04](../%7B01%7D_PYTHON/DAY04/STUDY_NOTES.md)에서 순회하며 점수를 누적하고, [DAY05](../%7B01%7D_PYTHON/DAY05/STUDY_NOTES.md)에서 그 계산을 반환하는 함수로 만듭니다. |
@@ -305,15 +305,15 @@ nohtyP
 
 | 구분 | 주요 내용 | 실습 파일 |
 |---|---|---|
-| DAY01 | 기본 자료형과 변수 선언 | [hello.py](../DAY01/hello.py) |
-| DAY01 | 절대·상대 경로, 현재 작업 폴더 | [ex_python_path.py](../DAY01/ex_python_path.py) |
-| DAY01 | 외부 패키지 가져오기와 버전 확인 | [check_pkg.py](../DAY01/check_pkg.py) |
-| DAY02 | 객체 참조, `id()`, 변수 재할당 | [ex_var01.py](../DAY02/ex_var01.py), [ex_var02.py](../DAY02/ex_var02.py) |
-| DAY02 | 출력 구분자와 종료 문자 | [ex_print01.py](../DAY02/ex_print01.py) |
-| DAY02 | `%` 서식과 f-string | [ex_print02.py](../DAY02/ex_print02.py) |
-| DAY02 | 파일 객체와 파일 출력 | [ex_print03.py](../DAY02/ex_print03.py) |
-| DAY02 | 입력과 형 변환 | [ex_input01.py](../DAY02/ex_input01.py) |
-| DAY02 | 자기소개 입력·파일 저장 종합 실습 | [ex_print_input.py](../DAY02/ex_print_input.py) |
+| DAY01 | 기본 자료형과 변수 선언 | [hello.py](../%7B00%7D_PRE/DAY01/hello.py) |
+| DAY01 | 절대·상대 경로, 현재 작업 폴더 | [ex_python_path.py](../%7B00%7D_PRE/DAY01/ex_python_path.py) |
+| DAY01 | 외부 패키지 가져오기와 버전 확인 | [check_pkg.py](../%7B00%7D_PRE/DAY01/check_pkg.py) |
+| DAY02 | 객체 참조, `id()`, 변수 재할당 | [ex_var01.py](../%7B00%7D_PRE/DAY02/ex_var01.py), [ex_var02.py](../%7B00%7D_PRE/DAY02/ex_var02.py) |
+| DAY02 | 출력 구분자와 종료 문자 | [ex_print01.py](../%7B00%7D_PRE/DAY02/ex_print01.py) |
+| DAY02 | `%` 서식과 f-string | [ex_print02.py](../%7B00%7D_PRE/DAY02/ex_print02.py) |
+| DAY02 | 파일 객체와 파일 출력 | [ex_print03.py](../%7B00%7D_PRE/DAY02/ex_print03.py) |
+| DAY02 | 입력과 형 변환 | [ex_input01.py](../%7B00%7D_PRE/DAY02/ex_input01.py) |
+| DAY02 | 자기소개 입력·파일 저장 종합 실습 | [ex_print_input.py](../%7B00%7D_PRE/DAY02/ex_print_input.py) |
 
 ## 2. 개발환경 설정 정리
 
@@ -593,7 +593,7 @@ logfile.close()
 
 ### 4.6 종합 실습: 자기소개 파일 만들기
 
-[ex_print_input.py](../DAY02/ex_print_input.py)는 지금 배운 내용을 연결한 프로그램이다.
+[ex_print_input.py](../%7B00%7D_PRE/DAY02/ex_print_input.py)는 지금 배운 내용을 연결한 프로그램이다.
 
 1. `input()`으로 이름·전공·졸업 여부·좋아하는 것·싫어하는 것·하고 싶은 것, 총 6개를 입력받는다.
 2. 변수에 입력 결과를 연결한다.
@@ -655,7 +655,7 @@ DAY01의 변수·기본 자료형과 DAY02의 객체 참조·형 변환을 바�
 
 ### 8.1 값과 자료형 함께 확인
 
-실습: [ex_datatype_01.py](../DAY03/ex_datatype_01.py)
+실습: [ex_datatype_01.py](../%7B00%7D_PRE/DAY03/ex_datatype_01.py)
 
 ```python
 msg = "Hello Python"
@@ -673,7 +673,7 @@ print(f"{isok} 타입 => {type(isok)}")
 
 ### 8.2 형 변환과 재할당
 
-실습: [ex_datatype_02.py](../DAY03/ex_datatype_02.py)
+실습: [ex_datatype_02.py](../%7B00%7D_PRE/DAY03/ex_datatype_02.py)
 
 ```python
 num = 4
@@ -733,7 +733,7 @@ C int 크기는 구현에 따라 다르며 항상 4바이트라고 단정할 수
 
 ### 8.7 문자열: 인덱싱과 슬라이싱
 
-실습: [ex_str01.py](../DAY03/ex_str01.py)
+실습: [ex_str01.py](../%7B00%7D_PRE/DAY03/ex_str01.py)
 
 문자열은 여러 문자로 구성된 시퀀스다. 공백도 한 문자로 센다.
 
@@ -866,7 +866,7 @@ PY311(Python 3.11)에서는 f-string 바깥과 표현식 안쪽에 같은 따옴
 
 ### 9.8 문자열 연산: 연결과 반복
 
-실습: [ex_str_03.py](../DAY04/ex_str_03.py). 앞에서 문자를 선택하는 방법을 배웠다면, 이번에는 문자열을 합치고 반복해서 새로운 문자열을 만든다.
+실습: [ex_str_03.py](../%7B00%7D_PRE/DAY04/ex_str_03.py). 앞에서 문자를 선택하는 방법을 배웠다면, 이번에는 문자열을 합치고 반복해서 새로운 문자열을 만든다.
 
 **소스코드**
 
@@ -995,7 +995,7 @@ False
 
 ### 9.11 문자열 내장함수: len, min, max
 
-2026-11-23 추가 학습. 실습: [ex_str_04.py](../DAY04/ex_str_04.py). len으로 개수를 구하고, min과 max로 문자열의 문자 중 코드 포인트가 가장 작거나 큰 문자를 선택한다.
+2026-11-23 추가 학습. 실습: [ex_str_04.py](../%7B00%7D_PRE/DAY04/ex_str_04.py). len으로 개수를 구하고, min과 max로 문자열의 문자 중 코드 포인트가 가장 작거나 큰 문자를 선택한다.
 
 **소스코드**
 
@@ -1055,7 +1055,7 @@ ASCII 문자는 유니코드에서도 같은 코드값을 사용하지만, ord�
 
 ### 9.13 문자열 메서드와 불변성
 
-실습: [ex_str_05.py](../DAY04/ex_str_05.py). 내장함수는 `len(msg)`, 메서드는 `msg.upper()`처럼 객체를 통해 호출한다.
+실습: [ex_str_05.py](../%7B00%7D_PRE/DAY04/ex_str_05.py). 내장함수는 `len(msg)`, 메서드는 `msg.upper()`처럼 객체를 통해 호출한다.
 
 **소스코드**
 
@@ -1194,7 +1194,7 @@ False
 
 ### 9.17 split: 문자열을 나누어 리스트로 받기
 
-2026-11-23 추가 실습: [ex_str_06.py](../DAY04/ex_str_06.py). 앞에서 배운 검색·치환에 이어, 문자열을 나누고 다시 연결하는 방법을 배웠다.
+2026-11-23 추가 실습: [ex_str_06.py](../%7B00%7D_PRE/DAY04/ex_str_06.py). 앞에서 배운 검색·치환에 이어, 문자열을 나누고 다시 연결하는 방법을 배웠다.
 
 **소스코드**
 
@@ -1327,7 +1327,7 @@ strip은 양 끝 공백만 없애고, split은 연속된 공백을 구분자로 
 
 ### DAY01/check_pkg.py
 
-[check_pkg.py](../DAY01/check_pkg.py)
+[check_pkg.py](../%7B00%7D_PRE/DAY01/check_pkg.py)
 
 ```python
 # -----------------------------------------
@@ -1350,7 +1350,7 @@ print(f'numpy       v.{numpy.__version__}')
 
 ### DAY01/ex_python_path.py
 
-[ex_python_path.py](../DAY01/ex_python_path.py)
+[ex_python_path.py](../%7B00%7D_PRE/DAY01/ex_python_path.py)
 
 ```python
 ## ---------------------------------------------------------------------
@@ -1378,7 +1378,7 @@ print("현재 작업 디렉터리:", os.getcwd())
 
 ### DAY01/hello.py
 
-[hello.py](../DAY01/hello.py)
+[hello.py](../%7B00%7D_PRE/DAY01/hello.py)
 
 ```python
 # 설명 : 파이썬 변수 선언
@@ -1401,7 +1401,7 @@ is_ok = True    # 'True'는 문자열
 
 ### DAY02/ex_input01.py
 
-[ex_input01.py](../DAY02/ex_input01.py)
+[ex_input01.py](../%7B00%7D_PRE/DAY02/ex_input01.py)
 
 ```python
 # -----------------------------------------------------
@@ -1429,7 +1429,7 @@ print(f"입력받은 숫자 더하기 => int({first}) + int({second}) = {int(fir
 
 ### DAY02/ex_print01.py
 
-[ex_print01.py](../DAY02/ex_print01.py)
+[ex_print01.py](../%7B00%7D_PRE/DAY02/ex_print01.py)
 
 ```python
 # -----------------------------------------
@@ -1460,7 +1460,7 @@ print("새로운 메시지") # '새로운 메시지\n' 출력
 
 ### DAY02/ex_print02.py
 
-[ex_print02.py](../DAY02/ex_print02.py)
+[ex_print02.py](../%7B00%7D_PRE/DAY02/ex_print02.py)
 
 ```python
 # -----------------------------------------------------
@@ -1507,7 +1507,7 @@ print(f"오늘은 {year}년 {month}월 {day}일 수요일입니다") # '오늘�
 
 ### DAY02/ex_print03.py
 
-[ex_print03.py](../DAY02/ex_print03.py)
+[ex_print03.py](../%7B00%7D_PRE/DAY02/ex_print03.py)
 
 ```python
 # -----------------------------------------------------
@@ -1544,7 +1544,7 @@ logfile.close()
 
 ### DAY02/ex_print_input.py
 
-[ex_print_input.py](../DAY02/ex_print_input.py)
+[ex_print_input.py](../%7B00%7D_PRE/DAY02/ex_print_input.py)
 
 ```python
 # -----------------------------------------------------
@@ -1579,7 +1579,7 @@ myfile.close()
 
 ### DAY02/ex_var01.py
 
-[ex_var01.py](../DAY02/ex_var01.py)
+[ex_var01.py](../%7B00%7D_PRE/DAY02/ex_var01.py)
 
 ```python
 # -----------------------------------------
@@ -1600,7 +1600,7 @@ print("month     =>", month)         # 참조변수 month에 저장된 데이터
 
 ### DAY02/ex_var02.py
 
-[ex_var02.py](../DAY02/ex_var02.py)
+[ex_var02.py](../%7B00%7D_PRE/DAY02/ex_var02.py)
 
 ```python
 # -----------------------------------------
@@ -1629,7 +1629,7 @@ print("id(age)   =>", id(age))    # 참조변수 age에 저장된 주소 확인
 
 ### DAY03/ex_datatype_01.py
 
-[ex_datatype_01.py](../DAY03/ex_datatype_01.py)
+[ex_datatype_01.py](../%7B00%7D_PRE/DAY03/ex_datatype_01.py)
 
 ```python
 # -----------------------------------------------------------------
@@ -1674,7 +1674,7 @@ print(f"{isok} 타입 => {type(isok)}")
 
 ### DAY03/ex_datatype_02.py
 
-[ex_datatype_02.py](../DAY03/ex_datatype_02.py)
+[ex_datatype_02.py](../%7B00%7D_PRE/DAY03/ex_datatype_02.py)
 
 ```python
 # -----------------------------------------------------------------
@@ -1720,7 +1720,7 @@ print(f"num type => {num},{type(num)}, bnum type => {bnum},{type(bnum)}")
 
 ### DAY03/ex_str01.py
 
-[ex_str01.py](../DAY03/ex_str01.py)
+[ex_str01.py](../%7B00%7D_PRE/DAY03/ex_str01.py)
 
 ```python
 # -----------------------------------------------------------------
@@ -1751,7 +1751,7 @@ print(f'good => {msg[0:3]} / {msg[0:4]}')
 
 ### DAY04/ex_str_01.py
 
-[ex_str_01.py](../DAY04/ex_str_01.py)
+[ex_str_01.py](../%7B00%7D_PRE/DAY04/ex_str_01.py)
 
 ```python
 # -----------------------------------------------------------------------
@@ -1796,7 +1796,7 @@ print(data[ : :-1])
 
 ### DAY04/ex_str_02.py
 
-[ex_str_02.py](../DAY04/ex_str_02.py)
+[ex_str_02.py](../%7B00%7D_PRE/DAY04/ex_str_02.py)
 
 ```python
 # -----------------------------------------------------------------------
@@ -1812,7 +1812,7 @@ print(f"'123'의 원소 개수 => {len('123')}개")
 
 ### DAY04/ex_str_03.py
 
-[ex_str_03.py](../DAY04/ex_str_03.py)
+[ex_str_03.py](../%7B00%7D_PRE/DAY04/ex_str_03.py)
 
 ```python
 # -----------------------------------------------------------------------
@@ -1855,7 +1855,7 @@ print(f' 1 in {"123"} => {"1" in "123"}')
 
 ### DAY04/ex_str_04.py
 
-[ex_str_04.py](../DAY04/ex_str_04.py)
+[ex_str_04.py](../%7B00%7D_PRE/DAY04/ex_str_04.py)
 
 ```python
 # -----------------------------------------------------------------------
@@ -1889,7 +1889,7 @@ print(f'코드값 {111}의 문자 : {chr( 111 )}')
 
 ### DAY04/ex_str_05.py
 
-[ex_str_05.py](../DAY04/ex_str_05.py)
+[ex_str_05.py](../%7B00%7D_PRE/DAY04/ex_str_05.py)
 
 ```python
 # -----------------------------------------------------------------------
@@ -1956,7 +1956,7 @@ print(f"{data} => {data.isalpha()}")
 
 ### DAY04/ex_str_06.py
 
-[ex_str_06.py](../DAY04/ex_str_06.py)
+[ex_str_06.py](../%7B00%7D_PRE/DAY04/ex_str_06.py)
 
 ```python
 # -----------------------------------------------------------------------
@@ -2009,7 +2009,7 @@ print(f"오른쪽 끝부분 특정 문자열 제거 => [전] {datafile} - [후] 
 
 ## DAY02 ? 2026-11-25
 
-[DAY02: objects, lists, tuples, copying and unpacking](../DAY02/STUDY_NOTES.md)
+[DAY02: objects, lists, tuples, copying and unpacking](../%7B00%7D_PRE/DAY02/STUDY_NOTES.md)
 
 <!-- DAY_NOTES_NAV -->
 
