@@ -54,6 +54,8 @@ Python은 객체지향 설계를 기본으로 하되, 기본 문법 실습은 �
 | 본 수업 | DAY03 | [학습 정리](%7B01%7D_PYTHON/DAY03/STUDY_NOTES.md) | 딕셔너리·집합·range·조건문 |
 | 본 수업 | DAY04 | [학습 정리](%7B01%7D_PYTHON/DAY04/STUDY_NOTES.md) | 반복·enumerate·zip·match |
 | 본 수업 | DAY05 | [학습 정리](%7B01%7D_PYTHON/DAY05/STUDY_NOTES.md) | 컴프리헨션·문자열 서식·함수 |
+| 본 수업 | DAY06 | [학습 정리](%7B01%7D_PYTHON/DAY06/STUDY_NOTES.md) | 함수 심화·정렬·변환·성적 관리 |
+| 본 수업 | DAY07 | [학습 정리](%7B01%7D_PYTHON/DAY07/STUDY_NOTES.md) | 클래스·상속·텍스트 파일 입출력 |
 
 본 수업의 실제 작업 파일은 로컬의 형제 폴더 `{01}_PYTHON`에 있습니다.
 이 저장소의 `{01}_PYTHON`은 GitHub 게시용 복사본이며, 이번 정리는 양쪽에 반영했습니다.
