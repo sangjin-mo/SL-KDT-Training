@@ -1,5 +1,5 @@
-﻿# ==================================================================
-# PYTHON 함수 연습 2단계 — 15문제 (키워드 인자 · **kwargs · 범위 · 재귀 · lambda)
+# ==================================================================
+# PYTHON 함수 연습 2단계 — 17문제 (키워드 인자 · **kwargs · 범위 · 재귀 · lambda · 파일 입출력)
 # 문제에 적힌 함수 이름 그대로 함수를 만들고, 호출해서 출력 예와 비교하세요.
 # ==================================================================
 
@@ -15,7 +15,6 @@
 # - 문제의 풀이에서 판정할 값도 입력받습니다. 예를 들어 8번의 120점과 15번의 % 및 0을 허용합니다.
 # ==================================================================
 import re
-import json
 from pathlib import Path
 
 
@@ -844,15 +843,9 @@ else:
 # ##       학생이 없으면 '등록된 학생이 없습니다'를 출력합니다.
 # ##     - 5(종료): '종료합니다'를 출력하고 반복을 끝냅니다.
 # ##       그 밖의 번호에는 '1 ~ 5 중에서 고르세요'를 출력합니다.
-# ##        
-# ##       파일 입출력 기능 프로그램 종료 후 재실행해도 이전 정보가 나오도록 파일을 사용한 기능 추가
 # ## ----------------------------------------------------------------
 
-students_path = Path(__file__).with_name('students.json')
-try:
-    students = [(name, score) for name, score in json.loads(students_path.read_text(encoding='utf-8'))]
-except FileNotFoundError:
-    students = []
+students = []
 
 def add_student(students, name, score):
     students.append((name, score))
@@ -883,7 +876,6 @@ while True:
             print('점수는 정수로 입력하세요')
             continue
         add_student(students, name, score)
-        students_path.write_text(json.dumps(students, ensure_ascii=False), encoding='utf-8')
         print(f'{name} 추가')
     elif choice == '2':
         show(students)
@@ -904,6 +896,99 @@ while True:
         print('1 ~ 5 중에서 고르세요')
 
 # ## (17) 성적 관리 프로그램 - 파일 입출력 기능 추가
-# ## 16. 문제  - 파일 입출력 코드를 활용하여 해결함 
-# ##       파일 입출력 기능 프로그램 종료 후 재실행해도 이전 정보가 나오도록 파일을 사용한 기능 추가
+# ##     - 프로그램에서 학생 이름과 점수를 입력받아 텍스트 파일에 저장하고,
+# ##       다음 실행에서 직접 만든 파일을 불러오는 프로그램을 작성합니다.
+# ##     - 16번의 add_student(), show(), stats()를 재사용합니다.
+# ##     - DAY07 ex_file03.py의 읽기와 ex_file04.py의 이어쓰기를 참고합니다.
+# ##     - 제공되는 입력 파일은 없습니다. 첫 학생을 등록할 때 프로그램이
+# ##       현재 스크립트 옆에 students.txt를 자동으로 만듭니다.
+# ##       이후 등록은 같은 파일 끝에 학생 한 명당 한 줄씩 UTF-8로 저장합니다.
+# ##       이름과 점수 사이는 탭 하나로 구분합니다. 예: 민수\t85\n
+# ##     - 처음 실행해 파일이 없으면 빈 목록으로 시작합니다.
+# ##       학생을 추가할 때 한 줄을 저장하고, 재실행하면 이전 등록 순서대로 읽어옵니다.
+# ##
+# ##     STEP 1. load_students(file_path)를 완성합니다.
+# ##       힌트: with open(file_path, 'rt', encoding='utf-8')으로 한 줄씩 읽습니다.
+# ##       빈 줄은 건너뛰고, line.rstrip('\n').split('\t')으로 이름과 점수를 나눕니다.
+# ##       점수를 int()로 바꾼 뒤 (이름, 점수) 튜플을 리스트에 추가합니다.
+# ##       FileNotFoundError가 발생하면 빈 리스트를 반환합니다.
+# ##
+# ##     STEP 2. append_student(file_path, name, score)를 완성합니다.
+# ##       힌트: with open(file_path, 'at', encoding='utf-8')을 사용하면
+# ##       파일이 없을 때 생성하고, 있으면 기존 내용 뒤에 추가합니다.
+# ##       f-string으로 이름, 탭, 점수, 줄바꿈을 만들어 write()에 전달합니다.
+# ##
+# ##     STEP 3. 저장과 불러오기를 확인합니다.
+# ##       첫 실행에서 16번을 종료하고, 17번에서 2를 선택해 빈 목록을 확인합니다.
+# ##       이어서 1 → 민수 → 85 → 1 → 김 영희 → 92 → 5를 입력합니다.
+# ##       스크립트 옆에 생성된 students.txt를 열어 학생 두 명이 기록됐는지 확인합니다.
+# ##       재실행 후 16번을 종료하고, 학생을 다시 입력하지 않고 17번에서 2를 선택하면
+# ##       저장된 두 학생이 등록 순서대로
+# ##       출력됩니다. 3을 선택하면 김 영희가 먼저, 4를 선택하면
+# ##       '최고 92 / 최저 85 / 평균 88.5'가 출력됩니다.
 # ## ----------------------------------------------------------------
+
+def load_students(file_path):
+    students = []
+    try:
+        with open(file_path, 'rt', encoding='utf-8') as file:
+            for line in file:
+                if line == '\n':
+                    continue
+                name, score = line.split('\t')
+                students.append((name, int(score)))
+    except FileNotFoundError:
+        return []
+    return students
+
+
+def append_student(file_path, name, score):
+    with open(file_path, 'at', encoding='utf-8') as file:
+        file.write(f'{name}\t{score}\n')
+
+
+# 입력과 메뉴는 제공됩니다. 위의 파일 입출력 함수 두 개를 완성하세요.
+students_path = Path(__file__).with_name('students.txt')
+students = load_students(students_path)
+
+while True:
+    print('[17번 성적 관리]\n1. 학생 추가\n2. 전체 목록\n3. 점수순\n4. 성적 통계\n5. 종료')
+    choice = input('메뉴 번호 (1~5): ').strip()
+
+    if choice == '1':
+        while True:
+            name = input('이름: ').strip()
+            if name.isprintable() and any(char.isalpha() for char in name):
+                break
+            print('이름에는 문자가 하나 이상 있어야 하며 제어 문자는 입력할 수 없습니다.')
+
+        while True:
+            score_text = input('점수: ').strip()
+            if re.fullmatch(r'[+-]?[0-9]+', score_text):
+                try:
+                    score = int(score_text)
+                    break
+                except ValueError:
+                    pass
+            print('점수는 정수로 입력하세요.')
+
+        append_student(students_path, name, score)
+        add_student(students, name, score)
+        print(f'{name} 추가')
+    elif choice == '2':
+        show(students)
+    elif choice == '3':
+        ordered = sorted(students, key=lambda student: student[1], reverse=True)
+        show(ordered, title='점수순')
+    elif choice == '4':
+        result = stats(students)
+        if result is None:
+            print('등록된 학생이 없습니다')
+        else:
+            score_max, score_min, score_avg = result
+            print(f'최고 {score_max} / 최저 {score_min} / 평균 {score_avg:.1f}')
+    elif choice == '5':
+        print('종료합니다')
+        break
+    else:
+        print('1 ~ 5 중에서 고르세요')
