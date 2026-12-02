@@ -992,3 +992,73 @@ while True:
         break
     else:
         print('1 ~ 5 중에서 고르세요')
+
+
+## ----------------------------------------------------------------------------------
+## (18) - 계산기
+
+num1, num2 = 0, 0
+
+
+def print_menu():
+    print("=" * 20)
+    print(f"{'메뉴':^18}")
+    print("=" * 20)
+    print("1. 입력")
+    print("2. 덧셈")
+    print("3. 뺄셈")
+    print("4. 곱셈")
+    print("5. 나눗셈")
+    print("6. 종료")
+    print("=" * 20)
+
+
+def add(num1, num2):
+    print(num1 + num2)
+
+
+def sub(num1, num2):
+    print(num1 - num2)
+
+
+def mul(num1, num2):
+    print(num1 * num2)
+
+
+def div(num1, num2):
+    if num2 == 0:
+        print("0으로 나눌 수 없습니다.")
+        return
+    print(num1 / num2)
+
+
+def nums():
+    while True:
+        parts = input("정수 2개 입력(예: 10 40): ").split()
+        if len(parts) != 2:
+            print("정수를 정확히 2개 입력하세요.")
+            continue
+        try:
+            return int(parts[0]), int(parts[1])
+        except ValueError:
+            print("두 값 모두 정수로 입력하세요.")
+
+
+while True:
+    print_menu()
+    select_menu = input("메뉴 선택(1~6): ").strip()
+    if select_menu == '1':
+        num1, num2 = nums()
+    elif select_menu == '2':
+        add(num1, num2)
+    elif select_menu == '3':
+        sub(num1, num2)
+    elif select_menu == '4':
+        mul(num1, num2)
+    elif select_menu == '5':
+        div(num1, num2)
+    elif select_menu == '6':
+        print("종료합니다.")
+        break
+    else:
+        print("1~6 중에서 선택하세요.")
