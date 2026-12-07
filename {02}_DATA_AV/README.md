@@ -10,6 +10,10 @@
 - [학습 노트와 실습 코드](DAY02/STUDY_NOTES.md)에서 Series·DataFrame, 통계·조건 비교, CSV 읽기를 복습합니다.
 - [CSV 실습](DAY02/ex_csv01.ipynb)에 사용하는 [설비 정보](DATA/CSV/machines.csv)와 [공백 구분 예제](DATA/CSV/test.csv)를 함께 담았습니다.
 
+## DAY03 열 다루기와 조건 필터링
+
+- [학습 노트와 실습](DAY03/STUDY_NOTES.md)에서 열 선택·추가·삭제·이름 변경, 조건 필터링, 설비별 비교를 복습합니다. [센서 기록](DATA/CSV/telemetry.csv)은 노트북 실행에 사용합니다.
+
 ## DAY04 인덱스·행 선택·정렬
 
 - [행과 셀 선택](DAY04/ex_select_row2.ipynb)과 [인덱스 설정·재설정](DAY04/ex_select_index.ipynb)을 실습합니다.
