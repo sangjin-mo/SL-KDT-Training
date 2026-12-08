@@ -19,4 +19,10 @@
 - [행과 셀 선택](DAY04/ex_select_row2.ipynb)과 [인덱스 설정·재설정](DAY04/ex_select_index.ipynb)을 실습합니다.
 - [행 선택 실습](DAY04/ex_test01.ipynb), [정렬 실습](DAY04/ex_test02.ipynb), [자동차 연비 확인문제](DAY04/%5B확인문제%5D_1207_auto_mpg.ipynb)와 [복습문제](DAY04/%5B복습문제%5D_1207_auto_mpg.ipynb)를 함께 확인할 수 있습니다.
 
+## DAY05 설비와 타이타닉 데이터 시각화
+
+- [학습 노트](DAY05/STUDY_NOTES.md)에서 막대·선·히스토그램·산점도 작성법, 기준선·스타일·파일 저장, 그래프 해석을 복습합니다.
+- [pandas 그래프](DAY05/ex_df_plot.ipynb), [Matplotlib 실습](DAY05/ex_matplot_01.ipynb), [설비 그래프와 해석](DAY05/ex_test01.ipynb)을 함께 볼 수 있습니다.
+- [타이타닉 복습문제](DAY05/%5B복습문제%5D_1208_titanic.ipynb)와 실행에 필요한 [타이타닉 CSV](DATA/CSV/titanic_train.csv)를 담았습니다.
+
 파이썬 모듈 복습 코드는 [DAY07 모듈과 패키지](../%7B01%7D_PYTHON/DAY07/modules/STUDY_NOTES.md)에 있습니다.
