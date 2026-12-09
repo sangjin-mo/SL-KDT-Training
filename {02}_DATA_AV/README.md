@@ -29,5 +29,6 @@
 
 - [학습 노트](DAY06/STUDY_NOTES.md)에서 센서 산점도의 색·크기·투명도, 타이타닉 결측치, Auto MPG 자료형과 연식 처리를 복습합니다.
 - [산점도 스타일](DAY06/ex_scatter_style.ipynb), [자료형 변환](DAY06/ex_convert_type.ipynb), [자료형 변환 2](DAY06/ex_convert_type2.ipynb)를 함께 볼 수 있습니다. 연식 변환 예제는 학습 노트의 연식 코드 설명을 참고하세요.
+- [압력 이상값 실습](DAY06/ex_outlier.ipynb)은 [전처리 전 센서 데이터](DATA/CSV/telemetry_raw.csv)의 압력값을 상자그림과 IQR로 확인하고 경계값으로 조정합니다.
 
 파이썬 모듈 복습 코드는 [DAY07 모듈과 패키지](../%7B01%7D_PYTHON/DAY07/modules/STUDY_NOTES.md)에 있습니다.

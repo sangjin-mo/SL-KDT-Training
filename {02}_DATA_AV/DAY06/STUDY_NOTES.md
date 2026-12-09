@@ -7,6 +7,7 @@
 | [산점도 스타일](ex_scatter_style.ipynb) | 71번 설비의 전압과 진동을 그린 뒤 압력을 색과 점 크기로 표시 |
 | [자료형 변환](ex_convert_type.ipynb) | Auto MPG의 마력 열에서 `?`를 찾고, 해당 기록을 제외한 뒤 숫자로 변환 |
 | [자료형 변환 2](ex_convert_type2.ipynb) | `to_numeric()`과 범주형 변환. 날짜 변환 예제는 아래의 연식 코드 설명과 함께 읽기 |
+| [압력 이상값](ex_outlier.ipynb) | 히스토그램과 상자그림으로 분포를 확인하고, IQR로 범위 밖 값을 찾아 경계값으로 조정 |
 
 ## 1. 필요한 행과 열을 골라 산점도 그리기
 
@@ -125,7 +126,45 @@ print(mpg_types[["model year", "model_year_full", "model_year_date"]].head())
 
 날짜형의 1월 1일은 연식만 있는 값을 날짜로 표현하기 위한 기본 날짜다.
 
-## 4. 강의자료에서 함께 복습할 내용
+## 4. 압력 이상값 찾기와 조정
+
+`telemetry_raw.csv`의 압력은 **42,938건**이 기록되어 있고, **292건**이 비어 있다. `describe()`로 확인한 압력의 최솟값은 **57.40**, 최댓값은 **9,999.00**이다. 히스토그램은 값이 어느 구간에 몰리는지 보여주고, 상자그림은 사분위수와 수염 밖의 점을 확인하는 데 쓴다.
+
+```python
+rawDF = pd.read_csv("../DATA/CSV/telemetry_raw.csv")
+s = rawDF["pressure"]
+
+print(s.describe())
+s.plot(kind="hist", bins=50, title="조정 전 압력 분포", xlabel="압력")
+plt.show()
+s.plot(kind="box", title="조정 전 압력 상자그림", ylabel="압력")
+plt.show()
+```
+
+IQR은 **3사분위수(Q3)에서 1사분위수(Q1)를 뺀 값**으로, 데이터 가운데 50%의 범위가 얼마나 넓은지 나타낸다. Q1보다 IQR의 1.5배만큼 낮은 값과 Q3보다 1.5배만큼 높은 값을 경계로 두고, 범위를 벗어난 값의 개수를 센다.
+
+```python
+q1 = s.quantile(0.25)
+q3 = s.quantile(0.75)
+iqr = q3 - q1
+lower = q1 - 1.5 * iqr
+upper = q3 + 1.5 * iqr
+
+is_low = s < lower
+is_high = s > upper
+outliers = s[is_low | is_high]
+print(f"IQR {iqr:.2f}, 기준 범위 {lower:.2f}~{upper:.2f}")
+print(f"하한 미만 {is_low.sum()}건, 상한 초과 {is_high.sum()}건, 합계 {len(outliers)}건")
+
+pressure_clipped = s.clip(lower, upper)
+print(f"조정 전 {s.min():.2f}~{s.max():.2f}")
+print(f"조정 후 {pressure_clipped.min():.2f}~{pressure_clipped.max():.2f}")
+print(f"조정 후 결측치 {pressure_clipped.isna().sum()}건")
+```
+
+Q1은 **93.44**, Q3은 **107.66**, IQR은 **14.22**였다. 하한 **72.11** 미만은 **116건**, 상한 **128.99** 초과는 **737건**으로 총 **853건**이 이상값 후보였다. `clip()`은 범위 밖 값을 가까운 경계값으로 조정한 Series를 반환하며, 행과 결측치 292건은 그대로 유지한다. IQR은 분포에서 멀리 떨어진 값을 찾는 기준이다. 실제 이상 설비나 센서 오류인지 판단하려면 같은 시각의 다른 센서값이나 설비의 정상 압력 범위와 비교한다.
+
+## 5. 강의자료에서 함께 복습할 내용
 
 | 자료 | 다시 볼 부분 |
 | --- | --- |
@@ -135,4 +174,4 @@ print(mpg_types[["model year", "model_year_full", "model_year_date"]].head())
 | `[보충]_선그래프_스타일_설정.pdf` | 선 스타일과 굵기, 마커, 범례 |
 | `[보충]_산점도_스타일_설정.pdf` | 투명도, 점 크기, 압력에 따른 색 표현 |
 
-중복·이상값은 강의자료에서 다룬 후속 복습 범위다. 중복은 `duplicated().sum()`으로 건수를 보고, 같은 관측으로 판단할 열이 정해지면 `drop_duplicates(subset=[...])`로 정리한다. 이상값은 `describe()`와 히스토그램으로 후보를 찾은 뒤 측정 범위와 비교한다. 처리 전후의 행 수와 결측치 개수를 출력하면 어떤 데이터가 줄거나 바뀌었는지 설명할 수 있다.
+중복은 `duplicated().sum()`으로 건수를 보고, 같은 관측으로 판단할 열이 정해지면 `drop_duplicates(subset=[...])`로 정리한다. 전처리 뒤 행 수와 결측치 개수를 다시 출력하면 어떤 데이터가 줄거나 바뀌었는지 설명할 수 있다.
