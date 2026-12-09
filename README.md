@@ -6,7 +6,7 @@ SL KDT 교육의 날짜별 학습 노트와 실습 코드입니다. 과정마다
 | --- | --- | --- |
 | [`{00}_PRE` 준비교육](%7B00%7D_PRE/README.md) | DAY01~04 | 개발환경, 변수, 입력·출력, 형 변환, 문자열 |
 | [`{01}_PYTHON` 파이썬교육](%7B01%7D_PYTHON/README.md) | DAY02~07 | 컨테이너, 조건·반복, 함수, 클래스, 파일 입출력, 예외 처리 |
-| [`{02}_DATA_AV` 데이터 분석](%7B02%7D_DATA_AV/README.md) | DAY01~05 | Jupyter 환경, pandas 기초, CSV 읽기, 행·열 선택, 정렬, Matplotlib 시각화 |
+| [`{02}_DATA_AV` 데이터 분석](%7B02%7D_DATA_AV/README.md) | DAY01~06 | Jupyter 환경, pandas 기초, CSV 읽기, 행·열 선택·정렬, 시각화, 전처리 |
 
 [파이썬 종합 학습 노트](%7B01%7D_PYTHON/STUDY_NOTES.md)에서 전체 수업의 개념과 복습 문제를 확인할 수 있습니다.
 
