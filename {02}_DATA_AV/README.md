@@ -1,5 +1,7 @@
 # {02}_DATA_AV 데이터 분석
 
+[데이터 처리·시각화 강의자료 모음](../SL_KDT_%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/%EA%B0%95%EC%9D%98%EC%9E%90%EB%A3%8C/26_%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%B2%98%EB%A6%AC)에서 수업 교안, 데이터 파일 설명, 그래프 스타일과 전처리 보충자료를 볼 수 있습니다.
+
 ## DAY01 개발환경 확인
 
 - [check.ipynb](DAY01/check.ipynb)는 PY311 커널에서 pandas, Matplotlib, seaborn의 버전을 확인하는 노트북입니다.
