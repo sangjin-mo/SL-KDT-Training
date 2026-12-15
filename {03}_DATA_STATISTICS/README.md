@@ -1,0 +1,12 @@
+# 데이터 분석과 통계
+
+사출 성형, 자동차 연비, 펭귄 데이터로 기술통계의 중심·퍼짐·분포를 살피고 그룹과 시간에 따라 다시 요약하는 과정이다.
+
+| 수업 | 학습 노트와 자료 | 내용 |
+| --- | --- | --- |
+| DAY01 | [실습 폴더](DAY01) | 자료의 종류, 대표값, 퍼짐, 이상치 후보 |
+| DAY02 · 2026-12-15 | [학습 노트](DAY02/STUDY_NOTES.md) · [Matplotlib 정리](DAY02/MATPLOTLIB_NOTES.md) | 히스토그램, 왜도·첨도, 로그 변환, 그룹·시간 요약, Auto MPG 분석 |
+
+DAY02의 [강의 PDF](DAY02/MATERIALS/DAY02_분포의_모양과_그룹별_요약.pdf)와 [Matplotlib 보충 PDF](DAY02/MATERIALS/%5B보충%5D_데이터_시각화_Matplotlib.pdf)를 학습 노트와 함께 읽는다. 실습 데이터는 [DATA/CSV](DATA/CSV)에 있다.
+
+노트북과 노트의 실행 기준 위치는 각 `DAY` 폴더이며, 수업 환경은 `STAT_PY312`다. `pandas`, `numpy`, `matplotlib`, `scipy`, `koreanize_matplotlib`을 사용한다. 펭귄 복습 문제는 계산·해석을 스스로 작성하는 원본 문제다.

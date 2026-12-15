@@ -1,5 +1,7 @@
 # SL_KDT_Traning
 
+최신 수업: [2026-12-15 데이터 통계 DAY02](../%7B03%7D_DATA_STATISTICS/DAY02/STUDY_NOTES.md) · [Matplotlib 보충 정리](../%7B03%7D_DATA_STATISTICS/DAY02/MATPLOTLIB_NOTES.md)
+
 Python 기초 강의노트 · DAY01~DAY04 · 환경 준비부터 문자열 처리까지
 
 [파이썬 종합 학습 노트](../%7B01%7D_PYTHON/STUDY_NOTES.md) · [모듈과 패키지](../%7B01%7D_PYTHON/DAY07/modules/STUDY_NOTES.md)
@@ -2021,3 +2023,18 @@ print(f"오른쪽 끝부분 특정 문자열 제거 => [전] {datafile} - [후] 
 
 - 2026-11-30 [DAY06 함수 심화와 성적 관리](../%7B01%7D_PYTHON/DAY06/STUDY_NOTES.md)
 - 2026-12-01 [DAY07 클래스와 텍스트 파일](../%7B01%7D_PYTHON/DAY07/STUDY_NOTES.md)
+
+
+## 2026-12-15 · 데이터 통계 DAY02
+
+[상세 학습 노트](../%7B03%7D_DATA_STATISTICS/DAY02/STUDY_NOTES.md) · [Matplotlib 노트](../%7B03%7D_DATA_STATISTICS/DAY02/MATPLOTLIB_NOTES.md) · [실습과 강의자료](../%7B03%7D_DATA_STATISTICS/README.md)
+
+- 분포: 히스토그램의 봉우리·대칭·꼬리를 보고 왜도와 초과첨도로 확인한다. 왜도가 0이라고 정규분포로 판단하지 않는다.
+- 로그 변환: 양수에 자연로그를 적용해 큰 값 사이의 간격을 압축한다. 사출 사이클 타임 왜도는 1.678에서 0.139로 줄었다.
+- 그룹: 라인별 무게 평균은 약 50.00g과 51.99g이다. 전체 평균 하나가 집단별 중심을 가릴 수 있어 개수·평균·표준편차를 함께 비교한다.
+- 시간: 날짜형 인덱스를 정렬한 뒤 `rolling`으로 관측 수 기준 흐름을 보고, `resample`로 일·주·월 단위 요약을 만든다.
+- Auto MPG: 마력의 `?` 6개를 결측값으로 처리했다. 마력 왜도는 로그 변환으로 1.087에서 0.370으로 감소했다. 일본과 미국의 평균 연비 차이는 같은 4기통끼리 비교하면 10.37에서 3.76mpg로 줄었다.
+- 시각화: `plt.hist()`의 도수·구간 경계, `bar()`의 막대 높이, `boxplot()`의 수염·중앙값·후보 점을 반환 객체에서 꺼낸다.
+
+해석은 출력에서 확인한 **사실 → 결과의 의미 → 다음에 확인할 계산이나 비교** 순서로 작성한다. 펭귄 복습 문제는 원본 상태로 보관한다.
+

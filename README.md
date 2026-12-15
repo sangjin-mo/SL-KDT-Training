@@ -7,11 +7,21 @@ SL KDT 교육의 날짜별 학습 노트와 실습 코드입니다. 과정마다
 | [`{00}_PRE` 준비교육](%7B00%7D_PRE/README.md) | DAY01~04 | 개발환경, 변수, 입력·출력, 형 변환, 문자열 |
 | [`{01}_PYTHON` 파이썬교육](%7B01%7D_PYTHON/README.md) | DAY02~07 | 컨테이너, 조건·반복, 함수, 클래스, 파일 입출력, 예외 처리 |
 | [`{02}_DATA_AV` 데이터 분석](%7B02%7D_DATA_AV/README.md) | DAY01~06 | Jupyter 환경, pandas 기초, CSV 읽기, 행·열 선택·정렬, 시각화, 전처리 |
+| [`{03}_DATA_STATISTICS` 데이터 통계](%7B03%7D_DATA_STATISTICS/README.md) | DAY01~02 | 기술통계, 분포의 모양, 그룹·시간 요약, Auto MPG 분석, Matplotlib |
 
 [파이썬 종합 학습 노트](%7B01%7D_PYTHON/STUDY_NOTES.md)에서 전체 수업의 개념과 복습 문제를 확인할 수 있습니다.
 
 각 과정 안내에서 날짜별 `STUDY_NOTES.md`와 실습 폴더를 바로 열 수 있습니다. 두 과정을 순서대로 복습할 때는 [누적 학습 노트](docs/STUDY_NOTES.md)에서 강의자료와 대표 실습을 함께 확인하세요.
 
+## 최근 학습 · 2026-12-15
+
+[DAY02 분포와 그룹별 요약](%7B03%7D_DATA_STATISTICS/DAY02/STUDY_NOTES.md) · [Matplotlib 정리](%7B03%7D_DATA_STATISTICS/DAY02/MATPLOTLIB_NOTES.md)
+
+강의 PDF 두 개와 실습 노트북을 연결해 히스토그램·왜도·첨도·로그 변환, `groupby`·`rolling`·`resample`, Auto MPG 분석 결과를 정리했습니다.
+
 ## 실행 환경
 
 준비교육에서 Windows 11, Anaconda, VS Code와 Python 3.11 환경 `PY311`을 사용했습니다. [개발환경 정리](%7B00%7D_PRE/DAY01/STUDY_NOTES.md)와 [Conda 패키지 기록](docs/environment)을 참고하세요. 현재 파일 디버그 실행에는 [공통 VS Code 설정](.vscode)을 사용합니다.
+
+데이터 통계 수업은 Python 3.12의 `STAT_PY312` 커널을 사용합니다. 각 실습의 상대 경로는 해당 `DAY` 폴더를 기준으로 합니다.
+
