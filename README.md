@@ -7,13 +7,19 @@ SL KDT 교육의 날짜별 학습 노트와 실습 코드입니다. 과정마다
 | [`{00}_PRE` 준비교육](%7B00%7D_PRE/README.md) | DAY01~04 | 개발환경, 변수, 입력·출력, 형 변환, 문자열 |
 | [`{01}_PYTHON` 파이썬교육](%7B01%7D_PYTHON/README.md) | DAY02~07 | 컨테이너, 조건·반복, 함수, 클래스, 파일 입출력, 예외 처리 |
 | [`{02}_DATA_AV` 데이터 분석](%7B02%7D_DATA_AV/README.md) | DAY01~06 | Jupyter 환경, pandas 기초, CSV 읽기, 행·열 선택·정렬, 시각화, 전처리 |
-| [`{03}_DATA_STATISTICS` 데이터 통계](%7B03%7D_DATA_STATISTICS/README.md) | DAY01~02 | 기술통계, 분포의 모양, 그룹·시간 요약, Auto MPG 분석, Matplotlib |
+| [`{03}_DATA_STATISTICS` 데이터 통계](%7B03%7D_DATA_STATISTICS/README.md) | DAY01~03 | 기술통계, 분포·확률, 그룹·시간 요약, Auto MPG 분석, 전처리 함수 |
 
 [파이썬 종합 학습 노트](%7B01%7D_PYTHON/STUDY_NOTES.md)에서 전체 수업의 개념과 복습 문제를 확인할 수 있습니다.
 
 각 과정 안내에서 날짜별 `STUDY_NOTES.md`와 실습 폴더를 바로 열 수 있습니다. 두 과정을 순서대로 복습할 때는 [누적 학습 노트](docs/STUDY_NOTES.md)에서 강의자료와 대표 실습을 함께 확인하세요.
 
-## 최근 학습 · 2026-12-15
+## 최근 학습 · 2026-12-16
+
+[DAY03 확률과 정규분포](%7B03%7D_DATA_STATISTICS/DAY03/STUDY_NOTES.md) · [전처리 흐름과 함수](%7B03%7D_DATA_STATISTICS/DAY03/PREPROCESS_NOTES.md)
+
+관측 비율·조건부 확률, 이항분포의 `pmf`·`cdf`, 정규분포의 표준화·`cdf`·`ppf`와 전처리 함수를 수업 PDF·실습 코드와 연결해 정리했습니다.
+
+## 이전 학습 · 2026-12-15
 
 [DAY02 분포와 그룹별 요약](%7B03%7D_DATA_STATISTICS/DAY02/STUDY_NOTES.md) · [Matplotlib 정리](%7B03%7D_DATA_STATISTICS/DAY02/MATPLOTLIB_NOTES.md)
 

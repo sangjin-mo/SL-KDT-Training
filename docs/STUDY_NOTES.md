@@ -1,6 +1,6 @@
 # SL_KDT_Traning
 
-최신 수업: [2026-12-15 데이터 통계 DAY02](../%7B03%7D_DATA_STATISTICS/DAY02/STUDY_NOTES.md) · [Matplotlib 보충 정리](../%7B03%7D_DATA_STATISTICS/DAY02/MATPLOTLIB_NOTES.md)
+최신 수업: [2026-12-16 데이터 통계 DAY03](../%7B03%7D_DATA_STATISTICS/DAY03/STUDY_NOTES.md) · [전처리 흐름과 함수](../%7B03%7D_DATA_STATISTICS/DAY03/PREPROCESS_NOTES.md)
 
 Python 기초 강의노트 · DAY01~DAY04 · 환경 준비부터 문자열 처리까지
 
@@ -2038,3 +2038,18 @@ print(f"오른쪽 끝부분 특정 문자열 제거 => [전] {datafile} - [후] 
 
 해석은 출력에서 확인한 **사실 → 결과의 의미 → 다음에 확인할 계산이나 비교** 순서로 작성한다. 펭귄 복습 문제는 원본 상태로 보관한다.
 
+
+
+## 2026-12-16 · 데이터 통계 DAY03
+
+[상세 학습 노트](../%7B03%7D_DATA_STATISTICS/DAY03/STUDY_NOTES.md) · [전처리 함수 노트](../%7B03%7D_DATA_STATISTICS/DAY03/PREPROCESS_NOTES.md) · [수업자료와 실습 목록](../%7B03%7D_DATA_STATISTICS/README.md)
+
+- 확률: 조건식의 `sum()`으로 개수를, `mean()`으로 관측 비율을 구한다. 조건부 확률은 조건에 따라 분모가 바뀐다.
+- 분포: `value_counts(normalize=True)`와 `cumsum()`으로 값별 상대도수와 누적비율을 구한다. 결점 수의 평균은 값 × 확률의 합과 같다.
+- 이항분포: 독립·동일 확률 시행 n번의 개수를 모형화한다. 정확히 k개는 `pmf(k)`, k개 이하는 `cdf(k)`, k개 이상은 `1 - cdf(k - 1)`로 계산한다.
+- 정규분포: `pdf()`는 밀도, 곡선 아래 면적이 확률이다. `cdf()`는 값에서 누적확률을, `ppf()`는 누적확률에서 기준값을 구한다.
+- 표준화: (값 - 평균) / 표준편차로 계산한다. 표준화가 치우친 모양을 정규분포로 바꾸지는 않는다.
+- 전처리: 구조 → 자료형·표기 → 결측·중복·범위 → 분포 → 이상치 후보 → 왜도·첨도 → 처리 방법 순서로 확인한다. 출력과 반환값, 원본과 변환 결과를 구분한다.
+- 모듈: `sys.path.append()`와 `importlib.reload()`를 복습하고 `pp.__file__`로 실제 불러온 파일을 확인한다.
+
+학습 노트의 코드 예제 14개를 실제 CSV와 참고 함수 구현으로 실행 검증했다. 실습 노트북과 `preprocess.py`에는 직접 작성하는 답안이 포함되어 있다.
