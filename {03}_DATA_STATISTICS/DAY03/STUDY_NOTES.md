@@ -1,11 +1,13 @@
 # DAY03 확률과 정규분포
 
-2026년 12월 16일. [수업 PDF](MATERIALS/DAY03_확률과_정규분포.pdf)를 바탕으로 관측 비율, 조건부 확률, 이항분포, 정규분포를 연결한다. 전처리 흐름은 [별도 노트](PREPROCESS_NOTES.md)에 정리했다.
+2026년 12월 16~17일. [수업 PDF v2 · 94쪽](MATERIALS/DAY03_확률과_정규분포_v2.pdf)를 바탕으로 관측 비율, 조건부 확률, 기댓값, 이항·포아송·정규분포를 연결한다. [이전 수업 PDF](MATERIALS/DAY03_확률과_정규분포.pdf)와 전처리 흐름의 [별도 노트](PREPROCESS_NOTES.md)도 함께 참고한다.
 
 | 자료 | 내용 |
 | --- | --- |
 | [확률의 기초](ex01_확률의_기초.ipynb) | 조건의 개수·비율, 조건부 확률, 상대도수 분포 |
+| [기댓값 실습](ex01_2_기댓값.ipynb) | 값 × 확률의 합, 주사위 실험, 제품당 평균 결점 수 |
 | [이항분포](ex02_이항분포.ipynb) | 베르누이 시행, 기대 개수, pmf·cdf, 상자 시뮬레이션 |
+| [포아송분포 실습](ex02_2_포아송분포.ipynb) | 제품당 결점 수, 실제 비율과 모형 확률 비교 |
 | [정규분포](ex03_정규분포.ipynb) | 밀도곡선, 표준화, cdf·ppf |
 | [Auto MPG 실습](ex04_분석_실습_auto_mpg.ipynb) | 고연비 확률과 이항분포, 가속 시간의 정규분포 근사 |
 | [전처리 함수 실습](ex05_전처리_함수_만들기.ipynb) | 데이터 점검·정리 함수를 직접 구현 |
@@ -178,6 +180,85 @@ print("가운데 95% 구간:", stats.norm.ppf([0.025, 0.975], loc=m, scale=s))
 표준화는 `(값 - 평균) / 표준편차`다. 모양을 유지한 채 위치·폭을 바꾸므로 치우침을 없애지 않는다. 표준편차가 0인 열에는 그대로 적용할 수 없다. 정규분포에서 `z > 2`인 확률은 약 **2.28%**로, 수업의 '약 2.5%'는 95% 규칙에서 쓰는 근사 설명이다.
 
 `cdf`는 **값 → 왼쪽 누적확률**, `ppf`는 **왼쪽 누적확률 → 기준값**이다. 상위 5%의 시작값은 `ppf(0.95)`다. `quantile()`은 관측 데이터에서 구하는 분위수이며 정규모형의 분위수와 구분한다.
+
+## 9. 기댓값은 값에 확률을 곱한 합
+
+v2 PDF 25~29쪽을 참고했다. 기댓값은 한 번에 반드시 나오는 결과가 아니라 반복 결과의 평균을 설명한다. 주사위의 기댓값 3.5는 실제 눈금이 아니다. 결점 수의 기댓값에는 '개'라는 단위가 있다.
+
+```python
+countSR = moldDF["defects"].value_counts().sort_index()
+expectedDF = pd.DataFrame({"개수": countSR, "확률": countSR / countSR.sum()})
+expectedDF.index.name = "결점 수"
+expectedDF = expectedDF[["확률", "개수"]]
+expectedDF["값 × 확률"] = expectedDF.index * expectedDF["확률"]
+expected = expectedDF["값 × 확률"].sum()
+print(expectedDF.round(3))
+print(f"기댓값: {expected:.6f}개")
+print("원래 데이터 평균:", moldDF["defects"].mean())
+print("총결점 수:", (countSR.index * countSR).sum())
+```
+
+2,400개 제품의 총결점은 **3,002개**, 제품당 평균은 **3,002 / 2,400 = 1.250833개**다. 빈도표의 각 행에 대한 단순 평균과 제품 한 개당 평균은 다르다. 확률·개수·가중합을 먼저 구하고, 필요한 합계 행을 마지막에 붙인다. 합계 행을 포함해서 평균을 다시 계산하지 않는다.
+
+`random.seed(1)`은 Python `random`의 난수 시작 상태를 고정한다. 같은 시드를 다시 설정하고 같은 순서로 뽑으면 같은 수열을 재현한다. 모든 값을 1로 만드는 설정은 아니다.
+
+```python
+diceSR = pd.Series([1 / 6] * 6, index=range(1, 7))
+print("주사위의 이론 기댓값:", (diceSR.index * diceSR).sum())
+random.seed(1)
+rolls = [random.randint(1, 6) for _ in range(10000)]
+print("10,000번 시행의 평균:", sum(rolls) / len(rolls))
+```
+
+표시할 때만 반올림한다. 반올림한 확률을 다시 기댓값 계산에 사용하면 오차가 쌓일 수 있다.
+
+## 10. 포아송분포: 일정 범위의 발생 횟수
+
+v2 PDF 46~59쪽을 참고했다. 이항분포가 '20개 중 NG가 몇 개'라면, 여기서 포아송분포는 '제품 한 개에 결점이 몇 개'를 다룬다. 평균 `mu`에는 제품 한 개, 하루 등 범위가 붙는다. 포아송 모형은 일정한 발생률과 독립적인 발생 같은 가정을 가지므로, 횟수 자료라는 이유만으로 자동 적용하지 않는다.
+
+```python
+defSR = moldDF["defects"]
+mu = defSR.mean()
+realSR = defSR.value_counts(normalize=True).sort_index()
+cmpDF = pd.DataFrame({
+    "실제 비율": realSR,
+    "포아송 확률": stats.poisson.pmf(realSR.index, mu=mu),
+})
+print(cmpDF.round(3))
+print("3개 이상 — 실제:", (defSR >= 3).mean())
+print("3개 이상 — 포아송:", 1 - stats.poisson.cdf(2, mu=mu))
+
+fig, ax = plt.subplots(figsize=(7, 3))
+cmpDF["실제 비율"].plot(kind="bar", rot=0, color="lightgray", label="실제 비율", ax=ax)
+# pandas 막대그래프의 범주 위치 0, 1, ... 에 맞춘다.
+ax.plot(range(len(cmpDF)), cmpDF["포아송 확률"], "o-", color="red", label="포아송 확률")
+ax.set(xlabel="제품당 결점 수 (개)", ylabel="비율 · 확률", title="결점 수: 실제 비율과 포아송 확률")
+ax.legend()
+fig.tight_layout()
+plt.show()
+```
+
+관측 비율과 모형 확률은 구분한다. 결점이 3개 이상인 비율은 실제 약 **0.131**, 포아송 모형 약 **0.132**다. `1 - cdf(2)`가 3개 이상이고, `1 - cdf(3)`은 4개 이상이다. 관측된 결점 수 0~6개에 대응하는 모형 확률만 표에 담았으므로 그 열의 합은 1보다 작을 수 있다. 포아송분포는 7개 이상에도 확률을 가진다.
+
+제품당 평균이 같은 독립적인 제품 네 개의 결점을 합치면 포아송 모형의 평균은 `4 * mu`다. 실제 비율과 그림이 가깝다는 관측만으로 모든 조건에서 모형이 정확하다고 결론 내리지는 않는다.
+
+## 11. 표준점수·기준값을 확인할 때 고친 부분
+
+- `zSR = moldDF["strength_z"]`로 표준화한 열을 선택한다. `strength`를 선택하면 축 이름만 z일 뿐 원래 강도 값이 그려진다.
+- 표준화 후 평균은 약 0, 표본표준편차는 1인지 확인한다. 히스토그램 모양은 원래 값과 같다.
+- 원래 강도에 대한 `ppf()`에는 원래 강도의 평균·표준편차를 사용한다. 강도 하위 5% 모형 기준은 약 36.55 MPa다.
+- Auto MPG의 `acceleration`은 가속 시간(초)이다. 강도(MPa)·36 MPa 예제의 제목과 기준선을 그대로 사용하지 않는다.
+
+```python
+accSR = autoDF["acceleration"]
+accM, accS = accSR.mean(), accSR.std()
+print("가속 시간 평균·표준편차(초):", accM, accS)
+print("12초 미만 — 모형:", stats.norm.cdf(12, accM, accS))
+print("12초 미만 — 실제:", (accSR < 12).mean())
+print("느린 쪽 상위 5% 기준(초):", stats.norm.ppf(0.95, accM, accS))
+```
+
+상위 5%는 시간이 긴 쪽이므로 95% 분위수를 사용한다. 이번까지 작성한 실습의 실행 상태와 주요 수치는 [12월 17일 실습 결과](RESULTS_2026-12-17.md)에 정리했다.
 
 ## 그래프 작성 때 확인한 점
 

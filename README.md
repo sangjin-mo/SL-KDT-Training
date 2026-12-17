@@ -13,11 +13,13 @@ SL KDT 교육의 날짜별 학습 노트와 실습 코드입니다. 과정마다
 
 각 과정 안내에서 날짜별 `STUDY_NOTES.md`와 실습 폴더를 바로 열 수 있습니다. 두 과정을 순서대로 복습할 때는 [누적 학습 노트](docs/STUDY_NOTES.md)에서 강의자료와 대표 실습을 함께 확인하세요.
 
-## 최근 학습 · 2026-12-16
+## 최근 학습 · 2026-12-17
 
 [DAY03 확률과 정규분포](%7B03%7D_DATA_STATISTICS/DAY03/STUDY_NOTES.md) · [전처리 흐름과 함수](%7B03%7D_DATA_STATISTICS/DAY03/PREPROCESS_NOTES.md)
 
 관측 비율·조건부 확률, 이항분포의 `pmf`·`cdf`, 정규분포의 표준화·`cdf`·`ppf`와 전처리 함수를 수업 PDF·실습 코드와 연결해 정리했습니다.
+
+12월 17일에는 [v2 강의자료](%7B03%7D_DATA_STATISTICS/DAY03/MATERIALS/DAY03_확률과_정규분포_v2.pdf)의 기댓값·포아송분포를 반영하고, [실습 결과](%7B03%7D_DATA_STATISTICS/DAY03/RESULTS_2026-12-17.md)에 표·확률·그래프 실행 현황을 정리했습니다.
 
 ## 이전 학습 · 2026-12-15
 
