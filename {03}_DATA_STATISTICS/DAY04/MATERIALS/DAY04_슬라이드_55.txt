@@ -1,0 +1,23 @@
+슬라이드 55 
+
+## ----------------------------------------------
+## 강도 평균의 95% 신뢰구간 : 50개 표본으로 구하기
+## ----------------------------------------------
+## => 50개 표본
+sampleSR = allSR.sample(50, random_state=1)
+
+## => 개수, 표본평균, 표준오차 (표준편차 ÷ √n)
+n  = len(sampleSR)
+m  = sampleSR.mean()
+se = sampleSR.std() / np.sqrt(n)
+print("개수", n, " 표본평균", round(m, 2), " 표준오차", round(se, 4))
+print("sem()으로 구한 표준오차 :", round(sampleSR.sem(), 4))
+
+## => 가운데 95%의 경계 1.96과 신뢰구간
+z = stats.norm.ppf(0.975)
+print("z =", round(z, 2))
+lo, hi = m - z * se, m + z * se
+print("95% 신뢰구간 :", round(lo, 2), "~", round(hi, 2))
+
+## => 확인 : 전체 2,400개의 평균이 구간 안에 있는가
+print("전체 2,400개의 평균 :", round(allSR.mean(), 2))

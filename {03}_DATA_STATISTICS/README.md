@@ -8,6 +8,8 @@
 | DAY02 · 2026-12-15 | [학습 노트](DAY02/STUDY_NOTES.md) · [Matplotlib 정리](DAY02/MATPLOTLIB_NOTES.md) | 히스토그램, 왜도·첨도, 로그 변환, 그룹·시간 요약, Auto MPG 분석 |
 | DAY03 · 2026-12-16~17 | [학습 노트](DAY03/STUDY_NOTES.md) · [실습 결과](DAY03/RESULTS_2026-12-17.md) · [전처리 함수 정리](DAY03/PREPROCESS_NOTES.md) | 확률·기댓값, 이항·포아송·정규분포, pmf·cdf·ppf, 전처리 함수 |
 
+| DAY04 · 2026-12-18 | [학습 노트](DAY04/STUDY_NOTES.md) · [실습 결과](DAY04/RESULTS_2026-12-18.md) · [강의 PDF](DAY04/MATERIALS/DAY04_표본분포와_신뢰구간.pdf) · [보충 코드](DAY04/MATERIALS/DAY04_슬라이드_55.txt) | 표본분포, 표준오차, 중심극한정리, 평균·비율 신뢰구간 |
+
 DAY02의 [강의 PDF](DAY02/MATERIALS/DAY02_분포의_모양과_그룹별_요약.pdf)와 [Matplotlib 보충 PDF](DAY02/MATERIALS/%5B보충%5D_데이터_시각화_Matplotlib.pdf)를 학습 노트와 함께 읽는다. 실습 데이터는 [DATA/CSV](DATA/CSV)에 있다.
 
 DAY03은 [확률과 정규분포 PDF v2 · 94쪽](DAY03/MATERIALS/DAY03_확률과_정규분포_v2.pdf)와 [전처리 흐름과 함수 PDF](DAY03/MATERIALS/DAY03_데이터_분석_전처리_흐름과_함수.pdf)를 참고한다. [이전 PDF](DAY03/MATERIALS/DAY03_확률과_정규분포.pdf)도 보관한다. [공통 함수 폴더](../UTILS)와 DAY03의 `preprocess.py`는 함수 작성 실습 파일이고, `preprocess_code.py`는 참고 구현이다.
