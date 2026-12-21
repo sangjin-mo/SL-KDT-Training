@@ -7,13 +7,19 @@ SL KDT 교육의 날짜별 학습 노트와 실습 코드입니다. 과정마다
 | [`{00}_PRE` 준비교육](%7B00%7D_PRE/README.md) | DAY01~04 | 개발환경, 변수, 입력·출력, 형 변환, 문자열 |
 | [`{01}_PYTHON` 파이썬교육](%7B01%7D_PYTHON/README.md) | DAY02~07 | 컨테이너, 조건·반복, 함수, 클래스, 파일 입출력, 예외 처리 |
 | [`{02}_DATA_AV` 데이터 분석](%7B02%7D_DATA_AV/README.md) | DAY01~06 | Jupyter 환경, pandas 기초, CSV 읽기, 행·열 선택·정렬, 시각화, 전처리 |
-| [`{03}_DATA_STATISTICS` 데이터 통계](%7B03%7D_DATA_STATISTICS/README.md) | DAY01~04 | 기술통계, 분포·확률, 그룹·시간 요약, Auto MPG 분석, 전처리 함수 |
+| [`{03}_DATA_STATISTICS` 데이터 통계](%7B03%7D_DATA_STATISTICS/README.md) | DAY01~05 | 기술통계, 분포·확률, 그룹·시간 요약, Auto MPG 분석, 전처리 함수 |
 
 [파이썬 종합 학습 노트](%7B01%7D_PYTHON/STUDY_NOTES.md)에서 전체 수업의 개념과 복습 문제를 확인할 수 있습니다.
 
 각 과정 안내에서 날짜별 `STUDY_NOTES.md`와 실습 폴더를 바로 열 수 있습니다. 두 과정을 순서대로 복습할 때는 [누적 학습 노트](docs/STUDY_NOTES.md)에서 강의자료와 대표 실습을 함께 확인하세요.
 
-## 최근 학습 · 2026-12-21
+## 최근 학습 · 2026-12-21 · DAY05
+
+[가설검정과 피처 선택 학습노트](%7B03%7D_DATA_STATISTICS/DAY05/STUDY_NOTES.md) · [실행 결과와 미완성 문제](%7B03%7D_DATA_STATISTICS/DAY05/RESULTS_2026-12-21.md) · [강의 PDF](%7B03%7D_DATA_STATISTICS/DAY05/MATERIALS/DAY05_가설검정과_피처_선택.pdf)
+
+가설·p-value·카이제곱, 정규성·t-검정, 상관분석·분산분석과 피처 선별을 정리했습니다. 백신 보충 예제의 실행 결과와 공정 데이터 참고 계산을 확인하고, 실습 24문제 및 예제·해석의 미작성 상태를 표시했습니다.
+
+## 같은 날 복습 · 2026-12-21 · DAY04
 
 [DAY04 타이타닉 복습 결과](%7B03%7D_DATA_STATISTICS/DAY04/RESULTS_2026-12-21.md) · [학습노트](%7B03%7D_DATA_STATISTICS/DAY04/STUDY_NOTES.md)
 
