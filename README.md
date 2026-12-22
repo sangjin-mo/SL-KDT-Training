@@ -13,6 +13,12 @@ SL KDT 교육의 날짜별 학습 노트와 실습 코드입니다. 과정마다
 
 각 과정 안내에서 날짜별 `STUDY_NOTES.md`와 실습 폴더를 바로 열 수 있습니다. 두 과정을 순서대로 복습할 때는 [누적 학습 노트](docs/STUDY_NOTES.md)에서 강의자료와 대표 실습을 함께 확인하세요.
 
+## 미니프로젝트 · 2026-12-22
+
+[피싱 웹사이트 특성 분석](%7BMINI_PROJECT_03%7D/README.md) · [담당 분석 노트북](%7BMINI_PROJECT_03%7D/mini_project_03_사용자정보입력_분석초안.ipynb) · [최신 팀 발표 작업본](%7BMINI_PROJECT_03%7D/MATERIALS/7조_미니프로젝트_발표자료.pptx)
+
+사용자 정보 입력 기능의 카이제곱 검정·비율 신뢰구간·효과크기, 개수형 이상치 탐색과 추출값 검증을 정리했습니다. 데이터 준비 방법과 원본 품질의 확인 한계를 프로젝트 README에 기록했습니다.
+
 ## 최근 학습 · 2026-12-21 · DAY05
 
 [가설검정과 피처 선택 학습노트](%7B03%7D_DATA_STATISTICS/DAY05/STUDY_NOTES.md) · [실행 결과와 미완성 문제](%7B03%7D_DATA_STATISTICS/DAY05/RESULTS_2026-12-21.md) · [강의 PDF](%7B03%7D_DATA_STATISTICS/DAY05/MATERIALS/DAY05_가설검정과_피처_선택.pdf)

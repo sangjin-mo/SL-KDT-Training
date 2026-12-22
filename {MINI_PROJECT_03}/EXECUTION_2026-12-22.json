@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-22",
+  "python_environment": "STAT_PY312 / Python 3.12",
+  "results": [
+    {
+      "file": "ex06_IQR_이상치삭제.ipynb",
+      "status": "passed",
+      "code_cells": 18,
+      "figures": 10,
+      "numeric_assertions": true,
+      "seconds": 6.54
+    },
+    {
+      "file": "ex_이상치후보_시각확인.ipynb",
+      "status": "passed",
+      "code_cells": 18,
+      "figures": 9,
+      "numeric_assertions": false,
+      "seconds": 4.57
+    },
+    {
+      "file": "mini_project_03_사용자정보입력_분석초안.ipynb",
+      "status": "passed",
+      "code_cells": 15,
+      "figures": 8,
+      "numeric_assertions": true,
+      "seconds": 4.37
+    },
+    {
+      "file": "mini_project_이상치.ipynb",
+      "status": "passed",
+      "code_cells": 16,
+      "figures": 4,
+      "numeric_assertions": false,
+      "seconds": 4.43
+    },
+    {
+      "file": "개수형_분포와_이상치_검증.ipynb",
+      "status": "passed",
+      "code_cells": 10,
+      "figures": 5,
+      "numeric_assertions": true,
+      "seconds": 5.5
+    },
+    {
+      "file": "수치형_피싱여부_시각화.ipynb",
+      "status": "passed",
+      "code_cells": 8,
+      "figures": 6,
+      "numeric_assertions": false,
+      "seconds": 4.98
+    },
+    {
+      "file": "ex01_웹주소구조_이상치확인.py",
+      "status": "passed"
+    },
+    {
+      "file": "ex02_웹페이지구성_이상치확인.py",
+      "status": "passed"
+    },
+    {
+      "file": "ex03_사용자정보입력_이상치확인.py",
+      "status": "passed"
+    },
+    {
+      "file": "ex04_링크보안_이상치확인.py",
+      "status": "passed"
+    },
+    {
+      "file": "ex05_이상치후보_시각확인.py",
+      "status": "passed"
+    },
+    {
+      "file": "데이터준비.py",
+      "status": "passed"
+    },
+    {
+      "file": "MATERIALS/7조_미니프로젝트_발표자료.pptx",
+      "status": "structure passed",
+      "slides": 31,
+      "remaining": "마지막 결론 페이지에 미작성 항목 있음; 최신 전달본 그대로 보관"
+    }
+  ],
+  "limitations": [
+    "발표자료 시각적 렌더링 검증 불가",
+    "수집 당시 HTML의 실제 개수 재집계 불가",
+    "노트북 p-value·신뢰구간은 행 단위 독립을 가정하는 탐색 결과"
+  ]
+}
