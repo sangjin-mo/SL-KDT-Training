@@ -1,0 +1,50 @@
+<html>
+<head>
+    <title>Books to Scrape</title>
+
+    <style>
+        /* 태그 이름 : 모든 h1 태그 */
+        h1 { color: navy; }
+
+        /* class 값 : class가 price_color인 태그 */
+        .price_color { color: green; }
+
+        /* 태그 이름 + class 값 : class가 product_pod인 article 태그 */
+        article.product_pod { border: 1px solid gray; }
+
+        /* id 값 : id가 default인 태그 */
+        #default { background-color: white; }
+
+        /* 자손 : article 안쪽에 있는 모든 p 태그 */
+        article p { margin: 4px; }
+
+        /* 자식 : h3 바로 아래에 있는 a 태그 */
+        h3 > a { text-decoration: none; }
+
+        /* 순서 : 부모의 두 번째 자식인 li 태그 */
+        li:nth-child(2) { font-weight: bold; }
+    </style>
+
+    <script>
+        
+    </script>
+</head>
+<body>
+    <h1>All products</h1>
+    <article class="product_pod">
+        <h3><a href="a-light-in-the-attic_1000/index.html" title="A Light in the Attic">A Light in the ...</a></h3>
+        <p class="price_color">£51.77</p>
+        <p class="instock">In stock</p>
+    </article>
+    <article class="product_pod">
+        <h3><a href="tipping-the-velvet_999/index.html" title="Tipping the Velvet">Tipping the Velvet</a></h3>
+        <p class="price_color">£53.74</p>
+        <p class="instock">In stock</p>
+    </article>
+    <article class="product_pod">
+        <h3><a href="soumission_998/index.html" title="Soumission">Soumission</a></h3>
+        <p class="price_color">£50.10</p>
+        <p class="instock">In stock</p>
+    </article>
+</body>
+</html>

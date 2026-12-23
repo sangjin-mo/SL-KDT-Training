@@ -43,5 +43,32 @@
   },
   "check_py": "passed",
   "sql": "source reviewed; CREATE USER/GRANT not executed; edu login unverified",
-  "source_changes": "student notebook/HTML/CSV/local SQL preserved; public SQL copy uses placeholder"
+  "source_changes": "student notebook/HTML/CSV/local SQL preserved; public SQL copy uses placeholder",
+  "additional_practice": {
+    "find_find_all": {
+      "recorded_checker_result": "29/29",
+      "student_code_replayed": true,
+      "checker_modified": false,
+      "checker_execution": "saved result retained; replay collected check inputs",
+      "cards": 12,
+      "sum_prices": 2390500,
+      "max_price": 314500,
+      "min_price": 44000,
+      "out_of_stock": 2
+    },
+    "naver_csv": {
+      "source": "user-provided saved HTML / stripped 8-card sample",
+      "network_request": false,
+      "rows": 8,
+      "columns": [
+        "제목",
+        "개봉",
+        "별점",
+        "출연정보"
+      ],
+      "missing_fields": 0,
+      "sample_matches_original_csv": true,
+      "raw_browser_html_uploaded": false
+    }
+  }
 }

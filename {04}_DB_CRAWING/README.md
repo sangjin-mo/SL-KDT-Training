@@ -12,6 +12,16 @@
 - [실습 결과 book.csv](CRAWING/DAY01/book.csv)
 - [실습 계정 생성 SQL](SQL/add_user.sql)
 
+## 추가 복습 · find/find_all · 네이버 영화 CSV
+
+- [find/find_all 복습문제 작성본](CRAWING/DAY01/%5B복습문제%5D_find_find_all.ipynb): 저장된 확인 결과 **29개 중 29개 맞음**, 결론 작성 포함.
+- [부품 실습 HTML 1쪽](CRAWING/DAY01/parts_page1.html) · [2쪽](CRAWING/DAY01/parts_page2.html) · [3쪽](CRAWING/DAY01/parts_page3.html) · [CSS 연습 HTML](CRAWING/DAY01/books_css.html)
+- [네이버 영화 추출 노트북](CRAWING/DAY01/네이버영화_CSV_초안.ipynb) · [naver.csv](CRAWING/DAY01/naver.csv) · [영화 HTML 실습 샘플](CRAWING/DAY01/naver_movies_sample.html)
+
+네이버 실습은 사용자가 브라우저에서 제공한 HTML에 포함된 **8편의 스냅샷**을 처리한다. 현재 상영작 전체나 실시간 정보를 검증한 결과는 아니다. 자동 웹 요청 없이 로컬 파일에서 제목·개봉·별점·출연정보를 추출하며, 정확한 헤더와 쉼표가 있는 출연정보의 4열 보존을 확인했다.
+
+전체 브라우저 HTML `naver.html`은 업로드하지 않는다. 원본이 없으면 노트북이 `naver_movies_sample.html`을 자동 선택한다. 샘플에는 필요한 영화 태그만 남겼으며 브라우저 메타데이터·스크립트·이벤트 처리·외부 링크는 제거했다. 샘플만으로 실행해도 원본 HTML에서 만든 CSV와 같은 8행을 얻는다.
+
 ## 강의자료
 
 - [DAY01 데이터수집·웹크롤링](CRAWING/DAY01/MATERIALS/DAY01_데이터수집_웹크롤링.pdf)
