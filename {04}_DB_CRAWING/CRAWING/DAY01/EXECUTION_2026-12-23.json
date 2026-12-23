@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-23",
+  "python": "3.11.18",
+  "environment": "DATA_PY311",
+  "packages": {
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "requests": "2.34.2",
+    "beautifulsoup4": "4.15.0",
+    "oracledb": "26.1.0"
+  },
+  "crawl_verification": {
+    "mode": "offline replay using saved HTML; requests.get mocked",
+    "code_cells_executed": 14,
+    "articles": 20,
+    "section_links": 41,
+    "csv_rows": 20,
+    "csv_fields": 2,
+    "csv_matches_local": true,
+    "first_row": [
+      "A Light in the ...",
+      "51.77"
+    ],
+    "price_min": 13.99,
+    "price_max": 57.25,
+    "screen_titles_differ_from_title_attribute": 10
+  },
+  "robots_notebook": {
+    "status": "단독 T 제거된 최신본: 로컬 규칙 재생 검증 통과. 실제 Google 규칙 재요청은 하지 않음",
+    "live_request_performed": false,
+    "local_rule_demo": {
+      "/search?q=python": false,
+      "/": true,
+      "/search/about": false
+    },
+    "note": "겹치는 허용·금지 경로는 파서 결과와 규칙 문서를 직접 대조"
+  },
+  "html_verification": {
+    "div_count": 2,
+    "title": "MY HOME_탭",
+    "status": "passed"
+  },
+  "check_py": "passed",
+  "sql": "source reviewed; CREATE USER/GRANT not executed; edu login unverified",
+  "source_changes": "student notebook/HTML/CSV/local SQL preserved; public SQL copy uses placeholder"
+}

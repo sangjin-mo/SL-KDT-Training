@@ -8,10 +8,17 @@ SL KDT 교육의 날짜별 학습 노트와 실습 코드입니다. 과정마다
 | [`{01}_PYTHON` 파이썬교육](%7B01%7D_PYTHON/README.md) | DAY02~07 | 컨테이너, 조건·반복, 함수, 클래스, 파일 입출력, 예외 처리 |
 | [`{02}_DATA_AV` 데이터 분석](%7B02%7D_DATA_AV/README.md) | DAY01~06 | Jupyter 환경, pandas 기초, CSV 읽기, 행·열 선택·정렬, 시각화, 전처리 |
 | [`{03}_DATA_STATISTICS` 데이터 통계](%7B03%7D_DATA_STATISTICS/README.md) | DAY01~05 | 기술통계, 분포·확률, 그룹·시간 요약, Auto MPG 분석, 전처리 함수 |
+| [`{04}_DB_CRAWING` 데이터베이스·크롤링](%7B04%7D_DB_CRAWING/README.md) | DAY01 | Oracle 설치·접속, HTML, robots.txt, requests·BeautifulSoup, CSV 저장 |
 
 [파이썬 종합 학습 노트](%7B01%7D_PYTHON/STUDY_NOTES.md)에서 전체 수업의 개념과 복습 문제를 확인할 수 있습니다.
 
 각 과정 안내에서 날짜별 `STUDY_NOTES.md`와 실습 폴더를 바로 열 수 있습니다. 두 과정을 순서대로 복습할 때는 [누적 학습 노트](docs/STUDY_NOTES.md)에서 강의자료와 대표 실습을 함께 확인하세요.
+
+## 최근 학습 · 2026-12-23 · 데이터베이스·크롤링 DAY01
+
+[웹 크롤링 복습 노트](%7B04%7D_DB_CRAWING/CRAWING/DAY01/STUDY_NOTES.md) · [Oracle 설치·접속 정리](%7B04%7D_DB_CRAWING/SQL/STUDY_NOTES.md) · [검증·미완성 부분](%7B04%7D_DB_CRAWING/CRAWING/DAY01/RESULTS_2026-12-23.md)
+
+요청·응답·UTF-8·태그/속성·첫 페이지 도서 20권 추출과 CSV 저장을 복습했습니다. 강의 PDF 3개를 함께 보관하고, robots 규칙의 해석 차이·축약 제목·여러 페이지 수집의 미작성 상태를 구분했습니다. SQL 공개용 사본의 비밀번호는 자리표시자로 바꿨습니다.
 
 ## 미니프로젝트 · 2026-12-22
 

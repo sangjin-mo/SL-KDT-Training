@@ -1,6 +1,6 @@
 # SL_KDT_Traning
 
-최신 수업: [2026-12-17 확률·기댓값·포아송·정규분포](../%7B03%7D_DATA_STATISTICS/DAY03/STUDY_NOTES.md) · [실습 결과](../%7B03%7D_DATA_STATISTICS/DAY03/RESULTS_2026-12-17.md)
+최신 수업: [2026-12-23 웹 크롤링](../%7B04%7D_DB_CRAWING/CRAWING/DAY01/STUDY_NOTES.md) · [Oracle 설치·접속](../%7B04%7D_DB_CRAWING/SQL/STUDY_NOTES.md) · [실행 결과·미완성](../%7B04%7D_DB_CRAWING/CRAWING/DAY01/RESULTS_2026-12-23.md)
 
 Python 기초 강의노트 · DAY01~DAY04 · 환경 준비부터 문자열 처리까지
 
