@@ -1,5 +1,18 @@
 # 데이터베이스·웹 크롤링 학습 기록
 
+## DAY02 · 2026-12-24
+
+- [HTML 태그·CSS 선택자 학습 노트](CRAWING/DAY02/STUDY_NOTES.md)
+- [실행 확인·다음 학습 범위](CRAWING/DAY02/RESULTS_2026-12-24.md) · [검증 출력 JSON](CRAWING/DAY02/EXECUTION_2026-12-24.json)
+- [태그의 속성과 텍스트](CRAWING/DAY02/ex_05_attrs.ipynb)
+- [class·id·속성 선택자](CRAWING/DAY02/ex_06_css_selector.ipynb)
+- [자손·자식·순서 선택자](CRAWING/DAY02/ex_07_css_selector.ipynb)
+- [HTML 기초](CRAWING/DAY02/ex_001.html) · [링크·이미지·목록](CRAWING/DAY02/ex_002.html) · [표](CRAWING/DAY02/ex_003.html) · [CSS 적용](CRAWING/DAY02/ex_004.html)
+- [DAY02 교안 1224본](CRAWING/DAY02/MATERIALS/DAY02_데이터수집_웹크롤링_1224.pdf) · [태그 보충자료](CRAWING/DAY02/MATERIALS/%5B보충%5D_태그_이해하기.pdf) · [부록 HTML·CSS](CRAWING/DAY02/부록_태그_이해하기_예제/부록_태그_이해하기_예제)
+- [DAY01 교안 1223본](CRAWING/DAY01/MATERIALS/DAY01_데이터수집_웹크롤링_1223.pdf): 기존 DAY01 PDF와 별도 보관
+
+노트북 3개의 코드 셀 21개·결과 확인 36개를 DATA_PY311에서 검증했다. 도서 사이트는 저장된 HTML 출력으로 재검증했으며 새 요청은 하지 않았다. 현재 실습의 직계 p가 교안보다 2개 많은 점을 설명하고, 교안 후반의 여러 페이지·이미지 수집은 미작성 범위로 구분했다.
+
 ## DAY01 · 2026-12-23
 
 - [웹 크롤링 복습 노트](CRAWING/DAY01/STUDY_NOTES.md)
