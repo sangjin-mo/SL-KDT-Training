@@ -1,5 +1,13 @@
 # SL_KDT_Traning
 
+## 2026-12-28 · 데이터 수집 DAY03
+
+- [오늘의 학습 노트](../%7B04%7D_DB_CRAWING/CRAWING/DAY03/STUDY_NOTES.md): 목록·상세 수집, URL 분해·결합, 이미지 확인, JSON·KOBIS.
+- [검증·미작성 목록](../%7B04%7D_DB_CRAWING/CRAWING/DAY03/RESULTS_2026-12-28.md): 뉴스 5행·3열, 도서 1,000건, CSV 쉼표 오류와 별도 정리본, API 미실행 범위.
+- [DAY03 PDF](../%7B04%7D_DB_CRAWING/CRAWING/DAY03/MATERIALS/DAY03_openAPI활용%20크롤링.pdf).
+- DAY02 34쪽 복습은 예제 코드를 제공하고 교안 실습 9문제만 직접 작성하도록 구성. 실습 4~9는 미작성.
+
+
 최신 수업: [2026-12-24 HTML·CSS 선택자](../%7B04%7D_DB_CRAWING/CRAWING/DAY02/STUDY_NOTES.md) · [실행 확인](../%7B04%7D_DB_CRAWING/CRAWING/DAY02/RESULTS_2026-12-24.md) · 이전: [DAY01 웹 크롤링](../%7B04%7D_DB_CRAWING/CRAWING/DAY01/STUDY_NOTES.md) · [Oracle](../%7B04%7D_DB_CRAWING/SQL/STUDY_NOTES.md)
 
 Python 기초 강의노트 · DAY01~DAY04 · 환경 준비부터 문자열 처리까지

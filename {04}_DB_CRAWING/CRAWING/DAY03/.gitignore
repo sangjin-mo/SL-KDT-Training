@@ -1,0 +1,13 @@
+# Local API credentials
+kobis_key.txt
+*_key.txt
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+
+# Downloaded third-party images stay local
+/images/
+/covers/
+/cover_*.jpg
+/book_cover.jpg

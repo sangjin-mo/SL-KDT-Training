@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-28",
+  "network_requests": 0,
+  "image_deletions": 0,
+  "notebooks": [
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\DAY03\\ex_01_book.ipynb",
+      "syntax_passed": 9,
+      "comment_only_cells": [
+        5,
+        6
+      ]
+    },
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\DAY03\\ex_openAPI.ipynb",
+      "syntax_passed": 16,
+      "comment_only_cells": [
+        6,
+        7,
+        8,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\DAY03\\ex_SL.ipynb",
+      "syntax_passed": 4,
+      "comment_only_cells": []
+    },
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\DAY03\\ex_urlparser.ipynb",
+      "syntax_passed": 20,
+      "comment_only_cells": []
+    },
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\DAY03\\ex_검색 결과 수집_icrawler.ipynb",
+      "syntax_passed": 16,
+      "comment_only_cells": [
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\DAY02\\[복습문제]_1224_CSS선택자와_한쪽수집_34p.ipynb",
+      "syntax_passed": 33,
+      "comment_only_cells": [
+        32,
+        35,
+        38,
+        50,
+        53,
+        56
+      ]
+    }
+  ],
+  "executed_cells": [
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 1,
+      "stdout": ""
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 4,
+      "stdout": "ParseResult(scheme='https', netloc='user:pw@www.example.com:8080', path='/shop/list.html', params='type=a', query='page=2&sort=price', fragment='review')\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 6,
+      "stdout": "scheme   : https\nnetloc   : user:pw@www.example.com:8080\npath     : /shop/list.html\nparams   : type=a\nquery    : page=2&sort=price\nfragment : review\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 8,
+      "stdout": "https user:pw@www.example.com:8080 /shop/list.html\nhttps | user:pw@www.example.com:8080 | /shop/list.html\n요소 개수: 6\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 10,
+      "stdout": "hostname : www.example.com\nport     : 8080 <class 'int'>\nusername : user\npassword : pw\nWWW.Python.org -> www.python.org | port: None | username: None\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 12,
+      "stdout": "ParseResult(scheme='', netloc='', path='www.example.com/shop/list.html', params='', query='', fragment='')\nParseResult(scheme='', netloc='www.example.com', path='/shop/list.html', params='', query='', fragment='')\nParseResult(scheme='https', netloc='www.example.com', path='/shop/list.html', params='', query='', fragment='')\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 14,
+      "stdout": "https://www.example.com/shop/list.html?page=3\nhttps://www.example.com/board/view?id=10#top\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 16,
+      "stdout": "q=python&page=2&tag=web&tag=url <class 'str'>\n{'q': ['python'], 'page': ['2'], 'tag': ['web', 'url']}\npython 2 ['web', 'url']\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 18,
+      "stdout": "SplitResult(scheme='https', netloc='user:pw@www.example.com:8080', path='/shop/list.html;type=a', query='page=2&sort=price', fragment='review')\n요소 개수: 5\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 19,
+      "stdout": "scheme   : https\nnetloc   : user:pw@www.example.com:8080\npath     : /shop/list.html;type=a\nquery    : page=2&sort=price\nfragment : review\nhostname : www.example.com | port: 8080\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 21,
+      "stdout": "urlparse  path  : /shop/list.html\nurlparse  params: type=a\nurlsplit  path  : /shop/list.html;type=a\nurlsplit에 params 속성이 있는가: False\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 23,
+      "stdout": "ParseResult(scheme='https', netloc='www.example.com', path='/board/view', params='', query='id=10', fragment='top')\nSplitResult(scheme='https', netloc='www.example.com', path='/board/view', query='id=10', fragment='top')\nTrue True True True True\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 25,
+      "stdout": "urlparse : /a;x=1/b | params: y=2\nurlsplit : /a;x=1/b;y=2\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 27,
+      "stdout": "구성요소 5개 변환 https://www.example.com/board/view?id=10#top\n#top 변경 https://www.example.com/board/view?id=10\nhttps://www.example.com/board/view?id=20\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 29,
+      "stdout": "https://www.example.com/shop/detail.html\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 31,
+      "stdout": "base: https://www.example.com/shop/item/list.html?page=1\n\ndetail.html                    -> https://www.example.com/shop/item/detail.html\n./detail.html                  -> https://www.example.com/shop/item/detail.html\n../cart.html                   -> https://www.example.com/shop/cart.html\n../../index.html               -> https://www.example.com/index.html\n/login                         -> https://www.example.com/login\n//cdn.example.net/img/a.png    -> https://cdn.example.net/img/a.png\n?page=2                        -> https://www.example.com/shop/item/list.html?page=2\n#review                        -> https://www.example.com/shop/item/list.html?page=1#review\nhttps://docs.python.org/3/     -> https://docs.python.org/3/\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 33,
+      "stdout": "https://www.example.com/shop/detail.html\nhttps://www.example.com/shop/item/detail.html\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 35,
+      "stdout": "https://www.example.com/shop/item/img/a.png\nhttps://www.example.com/img/a.png\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 37,
+      "stdout": "문자열 덧셈: https://www.example.com/shop/list.html../cart.html\nurljoin    : https://www.example.com/cart.html\n"
+    },
+    {
+      "file": "ex_urlparser.ipynb",
+      "cell": 39,
+      "stdout": "article_01.html            -> https://www.example.com/news/2026/article_01.html\n../2025/list.html          -> https://www.example.com/news/2025/list.html\n/about                     -> https://www.example.com/about\nhttps://www.python.org/    -> https://www.python.org/\n#top                       -> https://www.example.com/news/2026/list.html#top\n?page=2                    -> https://www.example.com/news/2026/list.html?page=2\n\n같은 사이트 링크 수: 5\n  https://www.example.com/news/2026/article_01.html\n  https://www.example.com/news/2025/list.html\n  https://www.example.com/about\n  https://www.example.com/news/2026/list.html#top\n  https://www.example.com/news/2026/list.html?page=2\n"
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 2,
+      "stdout": "<class 'dict'>\n헤드램프\nA\n"
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 4,
+      "stdout": "2\nB\n"
+    },
+    {
+      "file": "ex_01_book.ipynb",
+      "cell": 2,
+      "stdout": ""
+    },
+    {
+      "file": "ex_01_book.ipynb",
+      "cell": 3,
+      "stdout": ""
+    },
+    {
+      "file": "ex_01_book.ipynb",
+      "cell": 8,
+      "stdout": ""
+    },
+    {
+      "file": "ex_01_book.ipynb",
+      "cell": 9,
+      "stdout": ""
+    },
+    {
+      "file": "ex_01_book.ipynb",
+      "cell": 10,
+      "stdout": "20개\n"
+    },
+    {
+      "file": "ex_01_book.ipynb",
+      "cell": 11,
+      "stdout": ""
+    }
+  ],
+  "checks": [
+    "Actual book extraction function: 20 items against saved page-one HTML."
+  ],
+  "image_folders": [
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\covers",
+      "files": 1,
+      "below_200": [
+        "cover_20.jpg"
+      ],
+      "unreadable": []
+    },
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\images\\headlamp",
+      "files": 15,
+      "below_200": [],
+      "unreadable": []
+    },
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\DAY03\\images\\headlamp",
+      "files": 20,
+      "below_200": [],
+      "unreadable": []
+    },
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\DAY03\\images\\sidemirror",
+      "files": 20,
+      "below_200": [],
+      "unreadable": []
+    },
+    {
+      "path": "{04}_DB_CRAWING\\CRAWING\\DAY03\\images\\taillamp",
+      "files": 20,
+      "below_200": [],
+      "unreadable": []
+    }
+  ],
+  "news_csv": {
+    "rows": 5,
+    "columns": [
+      "제목",
+      "내용",
+      "날짜"
+    ],
+    "content_lengths": [
+      1212,
+      963,
+      680,
+      839,
+      1148
+    ],
+    "empty_values": 0
+  },
+  "books_csv": {
+    "rows": 1000,
+    "raw_widths": {
+      "4": 863,
+      "5": 92,
+      "12": 2,
+      "6": 34,
+      "7": 7,
+      "10": 1,
+      "11": 1
+    },
+    "malformed_rows": 137,
+    "clean_file": "book_scrape_정리.csv",
+    "clean_shape": [
+      1000,
+      4
+    ]
+  },
+  "kobis": {
+    "key_file_available": false,
+    "live_api_executed": false,
+    "reason": "Only JSON examples executed; no key provided."
+  }
+}

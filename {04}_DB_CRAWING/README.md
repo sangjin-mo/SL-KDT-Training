@@ -1,5 +1,17 @@
 # 데이터베이스·웹 크롤링 학습 기록
 
+## DAY03 · 2026-12-28
+
+- [여러 페이지·이미지·URL·Open API 학습 노트](CRAWING/DAY03/STUDY_NOTES.md)
+- [검증 결과와 미작성 실습](CRAWING/DAY03/RESULTS_2026-12-28.md) · [실행 기록](CRAWING/DAY03/EXECUTION_2026-12-28.json)
+- [도서 50쪽 수집](CRAWING/DAY03/ex_01_book.ipynb) · [원본 CSV](CRAWING/DAY03/book_scrape.csv) · [열 정리 CSV](CRAWING/DAY03/book_scrape_정리.csv)
+- [SL 뉴스 수집](CRAWING/DAY03/ex_SL.ipynb) · [뉴스 CSV](CRAWING/DAY03/SL_news.csv)
+- [URL 분해·결합](CRAWING/DAY03/ex_urlparser.ipynb) · [이미지 수집](CRAWING/DAY03/ex_검색%20결과%20수집_icrawler.ipynb) · [Open API](CRAWING/DAY03/ex_openAPI.ipynb)
+- [DAY03 교안](CRAWING/DAY03/MATERIALS/DAY03_openAPI활용%20크롤링.pdf)
+- [DAY02 34쪽까지의 실습](CRAWING/DAY02/%5B복습문제%5D_1224_CSS선택자와_한쪽수집_34p.ipynb): 예제는 제공하고 교안 실습 9문제만 직접 작성.
+
+코드 28셀을 외부 요청 없이 확인했다. 뉴스 CSV 5행·3열, 도서 데이터 1,000건을 확인했다. 원본 도서 CSV의 쉼표 문제 137건은 원본을 보존하고 별도 수정본에 반영했다. Open API 실습 6개·이미지 실습 3개·DAY02 남은 실습 6개를 표시했다. 인증키가 없어 KOBIS 실제 요청은 하지 않았다. 검색 이미지와 표지는 업로드하지 않는다.
+
 ## DAY02 · 2026-12-24
 
 - [HTML 태그·CSS 선택자 학습 노트](CRAWING/DAY02/STUDY_NOTES.md)
