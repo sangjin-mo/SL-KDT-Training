@@ -11,3 +11,9 @@ __pycache__/
 /covers/
 /cover_*.jpg
 /book_cover.jpg
+
+*_key.txt.txt
+
+/SL_award_images/
+
+/SL_Award_수집결과.zip

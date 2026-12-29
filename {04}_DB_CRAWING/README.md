@@ -1,5 +1,16 @@
 # 데이터베이스·웹 크롤링 학습 기록
 
+## DAY04 · 2026-12-29
+
+- [정적·동적 페이지와 브라우저 자동화 학습 노트](CRAWING/DAY04/STUDY_NOTES.md)
+- [검증 결과·미작성 문제](CRAWING/DAY04/RESULTS_2026-12-29.md) · [실행 기록](CRAWING/DAY04/EXECUTION_2026-12-29.json)
+- [동적 크롤링 작성본](CRAWING/DAY04/ex_동적크롤링.ipynb) · [연습 서버](CRAWING/DAY04/practice_server.py)
+- [Playwright 예제·실습 폴더](CRAWING/DAY04) · [DAY04 교안](CRAWING/DAY04/MATERIALS/DAY04_데이터수집_동적크롤링_브라우저자동화.pdf)
+- [추가 완료한 Open API 실습](CRAWING/DAY03/ex_openAPI.ipynb) · [박스오피스 CSV](CRAWING/DAY03/boxoffice_20261226.csv)
+- [SL Award 과제](CRAWING/DAY03/과제_SL_Award_뉴스수집_4페이지.ipynb) · [52건 CSV](CRAWING/DAY03/SL_award.csv) · [표시 연도별 그래프](CRAWING/DAY03/SL_award_연도별.png)
+
+구문 59개와 작성 코드 11셀을 확인했다. 정적 12건·동적 0건·숨겨진 탭 36건을 로컬 서버로 비교했다. Open API 실습 6개는 작성·실행 기록이 있고, DAY04 뒤쪽 문제는 미작성으로 구분했다. 인증키·다운로드 이미지·사진 ZIP은 공개하지 않는다.
+
 ## DAY03 · 2026-12-28
 
 - [여러 페이지·이미지·URL·Open API 학습 노트](CRAWING/DAY03/STUDY_NOTES.md)

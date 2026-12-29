@@ -1,5 +1,14 @@
 # SL_KDT_Traning
 
+## 2026-12-29 · 데이터 수집 DAY04
+
+- [동적 크롤링·Playwright 학습 노트](../%7B04%7D_DB_CRAWING/CRAWING/DAY04/STUDY_NOTES.md)
+- [실행 결과·미작성 문제](../%7B04%7D_DB_CRAWING/CRAWING/DAY04/RESULTS_2026-12-29.md)
+- [DAY04 교안](../%7B04%7D_DB_CRAWING/CRAWING/DAY04/MATERIALS/DAY04_데이터수집_동적크롤링_브라우저자동화.pdf)
+- Open API 실습 6개 작성·실행 기록, 박스오피스 CSV 10건. SL Award 4페이지 52건 및 연도별 게시물 수 그래프 정리.
+- 정적/동적/숨겨진 탭의 실제 로컬 응답 비교. 외부 API 재호출 없이 작성 코드 11셀 확인.
+
+
 ## 2026-12-28 · 데이터 수집 DAY03
 
 - [오늘의 학습 노트](../%7B04%7D_DB_CRAWING/CRAWING/DAY03/STUDY_NOTES.md): 목록·상세 수집, URL 분해·결합, 이미지 확인, JSON·KOBIS.

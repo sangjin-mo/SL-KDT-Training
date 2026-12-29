@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-29",
+  "external_requests": 0,
+  "browser_automation_run": false,
+  "syntax": [
+    {
+      "file": "ex_playwright_basic.py",
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_bs4.py",
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_click.py",
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_more.py",
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_scroll.py",
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_search.py",
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_실습1.py",
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_playwright_실습2.py",
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_playwright_실습3.py",
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_playwright_종합실습.py",
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "practice_server.py",
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 2,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 3,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 7,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 10,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 12,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 14,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 15,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 16,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 29,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 31,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 33,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 34,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 36,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 38,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 40,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 42,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 43,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 45,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 47,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 49,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 50,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 52,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 54,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 55,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 57,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 60,
+      "status": "passed",
+      "comment_only": true
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 3,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 5,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 7,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 8,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 9,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 11,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 13,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 15,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 17,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 19,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 21,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 23,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 25,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 27,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 28,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 29,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "과제_SL_Award_뉴스수집_4페이지.ipynb",
+      "cell": 1,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "과제_SL_Award_뉴스수집_4페이지.ipynb",
+      "cell": 2,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "과제_SL_Award_뉴스수집_4페이지.ipynb",
+      "cell": 4,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "과제_SL_Award_뉴스수집_4페이지.ipynb",
+      "cell": 6,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "과제_SL_Award_뉴스수집_4페이지.ipynb",
+      "cell": 8,
+      "status": "passed",
+      "comment_only": false
+    },
+    {
+      "file": "과제_SL_Award_뉴스수집_4페이지.ipynb",
+      "cell": 10,
+      "status": "passed",
+      "comment_only": false
+    }
+  ],
+  "executed_cells": [
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 3,
+      "stdout": "<class 'dict'>\n헤드램프\nA\n"
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 5,
+      "stdout": "data Type: <class 'dict'>\n{'result': {'count': 2, 'list': [{'rank': '1', 'title': 'A'}, {'rank': '2', 'title': 'B'}]}}\ndata keys: dict_keys(['result'])\ndata value dict_values([{'count': 2, 'list': [{'rank': '1', 'title': 'A'}, {'rank': '2', 'title': 'B'}]}])\nitems [{'rank': '1', 'title': 'A'}, {'rank': '2', 'title': 'B'}]\n2\nB\n"
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 7,
+      "stdout": "3.5\n"
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 8,
+      "stdout": "2\n건조\n"
+    },
+    {
+      "file": "ex_openAPI.ipynb",
+      "cell": 9,
+      "stdout": "100\n250\n350\n"
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 7,
+      "stdout": "1 | fn_goPage(1); return false; | 1\n2 | fn_goPage(2); return false; | 2\n3 | fn_goPage(3); return false; | 3\n"
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 10,
+      "stdout": "200 12\nLED 헤드램프 모듈\nLED 헤드램프 모듈\n리어 콤비네이션 램프\n전동 사이드미러\n포그램프\n하이마운트 스톱램프\n도어 핸들 모듈\n룸 미러\n주간 주행등\n변속 레버\n전자식 변속 다이얼\n파워 윈도 스위치\n라이트 스위치\n<div id=\"list\"></div>\nJS가 채워지는 fetch()함수 존재 여부 체크 =>  True\n"
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 12,
+      "stdout": "200 0\n<div id=\"list\"></div>\nJS가 채워지는 fetch()함수 존재 여부 체크 =>  True\n"
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 14,
+      "stdout": ""
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 15,
+      "stdout": ""
+    },
+    {
+      "file": "ex_동적크롤링.ipynb",
+      "cell": 16,
+      "stdout": "/static => 정적웹 페이지 - 12개\n/js => 동적웹 페이지 - 0개\n/more => 동적웹 페이지 - 0개\n/tabs => 정적웹 페이지 - 36개\n"
+    }
+  ],
+  "checks": [
+    "JSON practice: temp/tags examples execute; price total=350.",
+    {
+      "route": "/static",
+      "part_card_count": 12
+    },
+    {
+      "route": "/js",
+      "part_card_count": 0
+    },
+    {
+      "route": "/click",
+      "part_card_count": 0
+    },
+    {
+      "route": "/more",
+      "part_card_count": 0
+    },
+    {
+      "route": "/tabs",
+      "part_card_count": 36
+    },
+    "Local teaching API page 1 has 12 items and has_next=True.",
+    {
+      "file": "boxoffice_20261226.csv",
+      "rows": 10,
+      "columns": [
+        "rank",
+        "title",
+        "audience"
+      ]
+    },
+    {
+      "file": "SL_award.csv",
+      "rows": 52,
+      "columns": [
+        "제목",
+        "사진",
+        "날짜"
+      ]
+    }
+  ],
+  "saved_api_execution": true,
+  "award_local_images": 52,
+  "api_key_file_included": false,
+  "downloaded_images_included": false
+}
