@@ -1,5 +1,13 @@
 # SL_KDT_Traning
 
+## 2026-12-30 · 데이터 수집 DAY05
+
+- [브라우저 자동화 학습 노트](../%7B04%7D_DB_CRAWING/CRAWING/DAY05/STUDY_NOTES.md): locator·inner_text·속성, expect와 클릭, rows 초기화 위치, CMD 실행.
+- [검증·작성 상태](../%7B04%7D_DB_CRAWING/CRAWING/DAY05/RESULTS_2026-12-30.md): 실제 Chromium으로 기본 12건·품절 2건, 클릭 36건·고유 번호 36개 확인.
+- [DAY05 40쪽 교안](../%7B04%7D_DB_CRAWING/CRAWING/DAY05/MATERIALS/DAY05_브라우저자동화.pdf) · [DAY04 56쪽 교안](../%7B04%7D_DB_CRAWING/CRAWING/DAY04/MATERIALS/DAY04_동적크롤링.pdf).
+- 별도 실습1의 기능은 basic 코드에 작성했고 실습 파일 칸은 비어 있음. 나머지 미작성 예제·문제도 구분해 기록.
+
+
 ## 2026-12-29 · 데이터 수집 DAY04
 
 - [동적 크롤링·Playwright 학습 노트](../%7B04%7D_DB_CRAWING/CRAWING/DAY04/STUDY_NOTES.md)

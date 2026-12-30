@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-30",
+  "playwright": "1.66.1",
+  "syntax": [
+    {
+      "file": "ex_playwright_basic.py",
+      "passed": true,
+      "comment_only": false
+    },
+    {
+      "file": "ex_playwright_bs4.py",
+      "passed": true,
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_click.py",
+      "passed": true,
+      "comment_only": false
+    },
+    {
+      "file": "ex_playwright_more.py",
+      "passed": true,
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_scroll.py",
+      "passed": true,
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_search.py",
+      "passed": true,
+      "comment_only": true
+    },
+    {
+      "file": "ex_playwright_실습1.py",
+      "passed": true,
+      "comment_only": false
+    },
+    {
+      "file": "ex_playwright_실습2.py",
+      "passed": true,
+      "comment_only": false
+    },
+    {
+      "file": "ex_playwright_실습3.py",
+      "passed": true,
+      "comment_only": false
+    },
+    {
+      "file": "ex_playwright_종합실습.py",
+      "passed": true,
+      "comment_only": false
+    },
+    {
+      "file": "practice_server.py",
+      "passed": true,
+      "comment_only": false
+    }
+  ],
+  "executed": [
+    {
+      "file": "ex_playwright_basic.py",
+      "status": "passed",
+      "checks": {
+        "parts": 12,
+        "out_of_stock": 2,
+        "first": "LED 헤드램프 모듈",
+        "last": "라이트 스위치"
+      },
+      "stdout": "playwright v.1.66.1\n웹 페이지 제목=> 부품 목록 (JS 렌더링)\n12\nLED 헤드램프 모듈\n18,000원\nP1001\n라이트 스위치\n105,000원\n12 2\n모든 부품 이름 :  ['LED 헤드램프 모듈', '리어 콤비네이션 램프', '전동 사이드미러', '포그램프', '하이마운트 스톱램프', '도어 핸들 모듈', '룸 미러', '주간 주행등', '변속 레버', '전자식 변속 다이얼', '파워 윈도 스위치', '라이트 스위치']\n['LED 헤드램프 모듈', '리어 콤비네이션 램프']\n"
+    },
+    {
+      "file": "ex_playwright_click.py",
+      "status": "passed",
+      "checks": {
+        "parts": 36,
+        "unique_ids": 36,
+        "page_counts": [
+          12,
+          12,
+          12
+        ],
+        "cumulative_counts": [
+          12,
+          24,
+          36
+        ],
+        "first": [
+          1,
+          "P1001",
+          "LED 헤드램프 모듈"
+        ],
+        "last": [
+          3,
+          "P1036",
+          "클러치 페달"
+        ]
+      },
+      "stdout": "playwright v.1.66.1\n웹 페이지 제목=> 부품 목록 (쪽 번호 : 클릭)\n1 쪽까지 누적: 12 건\n2 쪽까지 누적: 24 건\n3 쪽까지 누적: 36 건\n[1, 'P1001', 'LED 헤드램프 모듈']\n[1, 'P1002', '리어 콤비네이션 램프']\n[1, 'P1003', '전동 사이드미러']\n[1, 'P1004', '포그램프']\n[1, 'P1005', '하이마운트 스톱램프']\n[1, 'P1006', '도어 핸들 모듈']\n[1, 'P1007', '룸 미러']\n[1, 'P1008', '주간 주행등']\n[1, 'P1009', '변속 레버']\n[1, 'P1010', '전자식 변속 다이얼']\n[1, 'P1011', '파워 윈도 스위치']\n[1, 'P1012', '라이트 스위치']\n[2, 'P1013', '턴 시그널 램프']\n[2, 'P1014', '번호판 램프']\n[2, 'P1015', '사이드 리피터']\n[2, 'P1016', '아웃사이드 핸들']\n[2, 'P1017', '도어 래치']\n[2, 'P1018', '트렁크 래치']\n[2, 'P1019', '와이드 룸 미러']\n[2, 'P1020', '카메라 모니터 시스템']\n[2, 'P1021', '변속 케이블']\n[2, 'P1022', '파킹 브레이크 레버']\n[2, 'P1023', '페달 모듈']\n[2, 'P1024', '가속 페달']\n[3, 'P1025', '브레이크 페달']\n[3, 'P1026', '멀티펑션 스위치']\n[3, 'P1027', '시트 열선 스위치']\n[3, 'P1028', '비상등 스위치']\n[3, 'P1029', '매트릭스 헤드램프']\n[3, 'P1030', '웰컴 라이트']\n[3, 'P1031', '실내 무드 램프']\n[3, 'P1032', '후진등']\n[3, 'P1033', '도어 체커']\n[3, 'P1034', '후드 래치']\n[3, 'P1035', '전동 접이 미러']\n[3, 'P1036', '클러치 페달']\n"
+    }
+  ],
+  "external_site_requests": 0,
+  "validation_overrides": {
+    "headless": true,
+    "slow_mo": 0,
+    "port": "temporary unused port"
+  },
+  "source_modified": false
+}

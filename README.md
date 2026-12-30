@@ -8,11 +8,17 @@ SL KDT 교육의 날짜별 학습 노트와 실습 코드입니다. 과정마다
 | [`{01}_PYTHON` 파이썬교육](%7B01%7D_PYTHON/README.md) | DAY02~07 | 컨테이너, 조건·반복, 함수, 클래스, 파일 입출력, 예외 처리 |
 | [`{02}_DATA_AV` 데이터 분석](%7B02%7D_DATA_AV/README.md) | DAY01~06 | Jupyter 환경, pandas 기초, CSV 읽기, 행·열 선택·정렬, 시각화, 전처리 |
 | [`{03}_DATA_STATISTICS` 데이터 통계](%7B03%7D_DATA_STATISTICS/README.md) | DAY01~05 | 기술통계, 분포·확률, 그룹·시간 요약, Auto MPG 분석, 전처리 함수 |
-| [`{04}_DB_CRAWING` 데이터베이스·크롤링](%7B04%7D_DB_CRAWING/README.md) | DAY01~04 | Oracle, HTML·CSS 선택자, 수집·Open API, 동적 페이지·Playwright |
+| [`{04}_DB_CRAWING` 데이터베이스·크롤링](%7B04%7D_DB_CRAWING/README.md) | DAY01~05 | Oracle, HTML·CSS 선택자, 수집·Open API, 동적 페이지·Playwright |
 
 [파이썬 종합 학습 노트](%7B01%7D_PYTHON/STUDY_NOTES.md)에서 전체 수업의 개념과 복습 문제를 확인할 수 있습니다.
 
 각 과정 안내에서 날짜별 `STUDY_NOTES.md`와 실습 폴더를 바로 열 수 있습니다. 두 과정을 순서대로 복습할 때는 [누적 학습 노트](docs/STUDY_NOTES.md)에서 강의자료와 대표 실습을 함께 확인하세요.
+
+## 최근 학습 · 2026-12-30 · 웹 크롤링 DAY05
+
+[학습 노트](%7B04%7D_DB_CRAWING/CRAWING/DAY05/STUDY_NOTES.md) · [실행 결과·미작성 부분](%7B04%7D_DB_CRAWING/CRAWING/DAY05/RESULTS_2026-12-30.md) · [실습 폴더](%7B04%7D_DB_CRAWING/CRAWING/DAY05)
+
+Playwright 요소 찾기·값 추출, 클릭 후 대기, rows 초기화 위치와 CMD 실행 방법을 정리했습니다. 실제 로컬 브라우저에서 기본 12건과 3페이지 36건을 확인하고 코드 11개의 구문을 검사했습니다. DAY04·DAY05 분리 교안을 추가하고, 미작성 예제·실습은 그대로 표시했습니다.
 
 ## 최근 학습 · 2026-12-29 · 웹 크롤링 DAY04
 

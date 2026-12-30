@@ -1,5 +1,14 @@
 # 데이터베이스·웹 크롤링 학습 기록
 
+## DAY05 · 2026-12-30
+
+- [Playwright 기초·페이지 클릭 학습 노트](CRAWING/DAY05/STUDY_NOTES.md)
+- [실행 확인·미완성 작성 칸](CRAWING/DAY05/RESULTS_2026-12-30.md) · [실제 브라우저 실행 기록](CRAWING/DAY05/EXECUTION_2026-12-30.json)
+- [기본 조회 작성본](CRAWING/DAY05/ex_playwright_basic.py) · [3페이지 클릭 작성본](CRAWING/DAY05/ex_playwright_click.py) · [연습 서버](CRAWING/DAY05/practice_server.py)
+- [DAY05 교안 40쪽](CRAWING/DAY05/MATERIALS/DAY05_브라우저자동화.pdf) · [분리된 DAY04 교안 56쪽](CRAWING/DAY04/MATERIALS/DAY04_동적크롤링.pdf)
+
+Python 파일 11개 구문과 작성본 2개를 확인했다. 실제 Chromium에서 기본 12건·품절 2건, 클릭 36건·고유 번호 36개를 검증했다. 검증 중에만 창과 느린 동작을 끄고 임시 로컬 포트로 실행했으며 원본 코드는 그대로다. 별도 실습 작성 칸과 미작성 예제를 표시했다.
+
 ## DAY04 · 2026-12-29
 
 - [정적·동적 페이지와 브라우저 자동화 학습 노트](CRAWING/DAY04/STUDY_NOTES.md)
